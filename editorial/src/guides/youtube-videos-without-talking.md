@@ -2,7 +2,7 @@
 title: "How to Make YouTube Videos Without Talking"
 description: "Plan a silent YouTube tutorial with clear movements, readable text, natural sounds and an accessible caption track. Includes a timed paper-folding example."
 category: "Faceless YouTube"
-draft: true
+draft: false
 ---
 
 A quiet video can be surprisingly difficult to understand. The presenter folds a corner, the music changes and the finished box appears. What the learner needed was the instant the paper slipped under the flap.

@@ -2,7 +2,7 @@
 title: "24 Faceless YouTube Channel Ideas With a Second Episode"
 description: "Compare 24 faceless YouTube channel ideas by filming style, then plan two episodes for each with original footage, diagrams, screen recordings or sound."
 category: "Faceless YouTube"
-draft: true
+draft: false
 ---
 
 One way to choose a faceless channel is to ignore the camera for a moment. Open your project folders. Do you have drawings that changed through several versions? A collection of recordings? A game you designed? Each gives you something to show that another narrator cannot simply read from a public page.

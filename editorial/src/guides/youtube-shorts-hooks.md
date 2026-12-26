@@ -2,7 +2,7 @@
 title: "YouTube Shorts Hooks: 18 Openings You Can Actually Film"
 description: "Rewrite slow YouTube Shorts openings with 18 practical hooks, matching first frames, a timing exercise and a way to tell curiosity from confusion."
 category: "YouTube Shorts"
-draft: true
+draft: false
 ---
 
 A good hook gives the viewer something specific to notice. “Watch what happens” asks them to trust you. “Look at the bottom shelf when I turn the box” tells them where the interesting detail will appear.

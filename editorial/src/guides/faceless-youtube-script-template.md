@@ -2,7 +2,7 @@
 title: "Faceless YouTube Script Template With a Two-Minute Example"
 description: "Write a faceless YouTube script with matching footage, pauses and evidence checks. Copy a two-column template and adapt a complete two-minute example."
 category: "Faceless YouTube"
-draft: true
+draft: false
 ---
 
 Read the first sentence of your script aloud and point to the exact frame that proves it. If the editor would have to search for a generic clip, the sentence may need a more concrete job.

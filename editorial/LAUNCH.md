@@ -4,7 +4,7 @@ The canonical origin is https://ytniches.com. Confirm it before launch. All page
 
 1. In the existing Vercel project, use editorial as the Astro root with npm run build and dist output. Keep preview deployments private. The preview sitemap is for inspection only.
 2. Verify the domain in Google Search Console through DNS or supply the HTML verification token for the URL-prefix property via PUBLIC_GOOGLE_SITE_VERIFICATION before building.
-3. Complete editorial review and mark approved files draft: false. Only after launch authorization set YTNICHES_PUBLISH=approved in the production environment. The build checks VERCEL_ENV=production and every guide before enabling indexing.
+3. Production builds use VERCEL_ENV=production. Set draft: false on guides intended for publication. Draft guides block the production build. Preview deployments keep noindex and omit AdSense.
 4. Check live robots.txt, canonical redirects, rendered metadata and structured data in Rich Results Test. Submit https://ytniches.com/sitemap-index.xml only after public launch. Inspect the homepage and priority guides in Search Console.
 5. Review indexing, search queries and field Core Web Vitals once traffic provides enough data.
 

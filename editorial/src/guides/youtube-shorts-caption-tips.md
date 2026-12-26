@@ -2,7 +2,7 @@
 title: "How to Caption YouTube Shorts Without Hiding the Action"
 description: "Create readable captions for YouTube Shorts with timed text examples, safe placement tests and fixes for overlapping subtitles, wrong numbers and rushed cues."
 category: "YouTube Shorts"
-draft: true
+draft: false
 ---
 
 A perfect transcript can make a terrible caption track. Put “pull the blue thread under the loop” over the knot and the viewer has to choose between reading the sentence and seeing the movement.

@@ -2,7 +2,7 @@
 title: "How to Use Google Trends for YouTube Niche Research"
 description: "Compare YouTube Search interest in Google Trends, interpret the 0–100 index and use a recurring seasonal pattern to plan when to film a tutorial."
 category: "Niche Research"
-draft: true
+draft: false
 ---
 
 An annual spike can be good news for a creator who films ahead and terrible news for someone buying supplies the week interest peaks. Google Trends helps you decide which situation you're in. Its most useful contribution to a YouTube calendar is often the beginning of a rise, several weeks before the tallest point on the chart.

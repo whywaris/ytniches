@@ -2,7 +2,7 @@
 title: "How to Loop a YouTube Short Without a Visible Jump"
 description: "Create a seamless YouTube Shorts loop with three filming methods, a frame-by-frame edit, audio checks and a troubleshooting table for visible jumps."
 category: "YouTube Shorts"
-draft: true
+draft: false
 ---
 
 A loop fails in small ways. The notebook crosses the screen smoothly but the desk brightens at the join. The picture matches perfectly but a clipped syllable announces the restart. The trick is to plan the first and last frames together, then inspect the point where playback starts again.

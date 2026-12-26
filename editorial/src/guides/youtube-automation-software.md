@@ -2,7 +2,7 @@
 title: "YouTube Automation Software: Which Tools Are Worth Adding?"
 description: "Compare YouTube Studio, OBS, Audacity, ChatGPT Projects, n8n and the YouTube API. Choose software by testing one real production bottleneck at a time."
 category: "YouTube Automation"
-draft: true
+draft: false
 ---
 
 When a finished video sits unpublished because nobody knows which export is final, another editing app is unlikely to help. Start by giving one file a review status and one person responsibility for release. Then decide whether software could make that handoff easier.

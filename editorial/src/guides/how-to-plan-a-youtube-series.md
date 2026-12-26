@@ -2,7 +2,7 @@
 title: "How to Plan a YouTube Series People Can Join Halfway Through"
 description: "Plan a five-episode YouTube series with entry points, practice files, chapter timestamps and a release map. Follow a paper boat from storyboard to final film."
 category: "Creator Guides"
-draft: true
+draft: false
 ---
 
 The viewer who finds episode four through search needs two things. They need to know what they can accomplish today and where to get the material that normally comes from episode three. A series becomes much easier to follow when every installment answers those questions early.

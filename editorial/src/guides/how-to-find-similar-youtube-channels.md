@@ -2,7 +2,7 @@
 title: "How to Find Similar YouTube Channels for Useful Research"
 description: "Build a comparison list of similar YouTube channels using viewer tasks, audience reports and an evidence sheet. Learn which channels to exclude and why."
 category: "Niche Research"
-draft: true
+draft: false
 ---
 
 A channel with ten times your subscribers can be a useful comparison for an opening shot and a terrible comparison for a production schedule. Decide what you need to learn before collecting names. The closest match is often a creator who solves the same problem with the same constraints.

@@ -2,7 +2,7 @@
 title: "Build a YouTube Automation Agent That Drafts Video Briefs"
 description: "Build a draft-only YouTube automation agent with a sample dataset, prompt, expected output and failure tests. Start without giving it access to your channel."
 category: "YouTube Automation"
-draft: true
+draft: false
 ---
 
 A useful first YouTube automation agent reads a handful of viewer questions, checks what footage exists and proposes one episode you can actually make. Give it permission to draft a brief. Leave your channel disconnected until the brief consistently survives review.

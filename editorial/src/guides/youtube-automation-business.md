@@ -2,7 +2,7 @@
 title: "Running a YouTube Automation Business: A Team Playbook"
 description: "Organize a small YouTube production business with role assignments, sample briefs, cost controls, revision rules and a release process that protects the channel."
 category: "YouTube Automation"
-draft: true
+draft: false
 ---
 
 A YouTube automation business is a production operation. People or software take responsibility for repeatable tasks, and someone remains accountable for the work the channel publishes. The first useful document is a clear answer to a surprisingly awkward question. Who can stop Friday’s upload if the central example turns out to be wrong?

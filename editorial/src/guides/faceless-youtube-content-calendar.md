@@ -2,7 +2,7 @@
 title: "A 30-Day Faceless YouTube Content Calendar for One Creator"
 description: "Plan 30 days of faceless YouTube production with a daily calendar, three connected tutorials, a catch-up plan and a fair end-of-month review."
 category: "Faceless YouTube"
-draft: true
+draft: false
 ---
 
 The hardest part of a first content calendar is deciding what happens when the first recording goes wrong. A schedule full of upload dates leaves little room for a missing close-up, a noisy microphone or a lesson that takes twice as long as expected.

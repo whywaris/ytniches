@@ -2,7 +2,7 @@
 title: "YouTube Shorts Storyboard Template: Plan Six Useful Shots"
 description: "Storyboard a YouTube Short in six shots with a timed example, blank planning template, continuity checks and a second version for screen recordings."
 category: "YouTube Shorts"
-draft: true
+draft: false
 ---
 
 A storyboard lets you catch a missing piece of evidence while it still costs a pencil stroke to fix. Draw six boxes. Put the final result in the last one and the viewer's problem in the first. The four empty boxes between them show how much explanation you actually need.

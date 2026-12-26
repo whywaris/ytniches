@@ -2,7 +2,7 @@
 title: "How to Turn YouTube Comments Into Useful Video Ideas"
 description: "Build a private YouTube comment worksheet, separate symptoms from assumptions and turn recurring questions into a follow-up video you can verify."
 category: "Creator Guides"
-draft: true
+draft: false
 ---
 
 Someone writes, “I tried this twice and the thread still tangles.” That short comment may be more useful than a dozen requests for a longer video. It identifies a failed attempt. With one clarifying question you might learn which part of the process deserves its own close-up.

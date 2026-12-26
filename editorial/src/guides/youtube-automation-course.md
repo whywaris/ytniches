@@ -2,7 +2,7 @@
 title: "Free YouTube Automation Course: Build Your First Workflow"
 description: "Complete seven practical lessons using a sample channel, a production board, a test script and a private rehearsal. Includes a final assessment and answer key."
 category: "YouTube Automation"
-draft: true
+draft: false
 ---
 
 By the end of this free YouTube automation course, you'll have one complete practice episode, a reusable production board and a list of decisions you want to keep in human hands. You can finish the exercises with a phone or screen recorder, a spreadsheet and a video editor you already know.

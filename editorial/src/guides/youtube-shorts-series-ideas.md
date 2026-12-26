@@ -2,7 +2,7 @@
 title: "YouTube Shorts Series Ideas That Work in Any Order"
 description: "Build a YouTube Shorts series with eight repeatable concepts, a six-episode sample season and a shuffle test for viewers who discover episode five first."
 category: "YouTube Shorts"
-draft: true
+draft: false
 ---
 
 A person who meets your series halfway through should have a satisfying experience in the first clip they see. A returning viewer should recognize the rule quickly and still discover something new. That combination is the difference between a useful series and a sequence of fragments.

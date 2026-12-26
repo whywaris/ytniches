@@ -2,7 +2,7 @@
 title: "YouTube Playlist Strategy: Organize a Channel Around Viewer Goals"
 description: "Build a clear YouTube playlist strategy with beginner and troubleshooting paths, official series rules, end-screen choices and a signed-out navigation audit."
 category: "Creator Guides"
-draft: true
+draft: false
 ---
 
 Imagine searching for a fix to a puckered seam. You find a channel with eighty lessons and a playlist called “My Videos.” The answer may be there, but finding it requires work. A collection called “Fix a seam that won't lie flat” tells you exactly where to start.

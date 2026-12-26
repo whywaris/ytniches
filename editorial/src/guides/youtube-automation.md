@@ -2,7 +2,7 @@
 title: "What Is YouTube Automation? A Practical Beginner’s Guide"
 description: "Learn what YouTube automation means, how a channel produces one original episode and which decisions need a human check before a video goes public."
 category: "YouTube Automation"
-draft: true
+draft: false
 ---
 
 YouTube automation means using repeatable rules, software or delegated work to handle parts of running a channel. Scheduling a finished video is one example. Passing an approved recording to an editor with a written checklist is another. A channel can use both and still feature the person who made the video.

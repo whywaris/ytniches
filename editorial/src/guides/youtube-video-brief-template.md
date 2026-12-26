@@ -2,7 +2,7 @@
 title: "YouTube Video Brief Template: A One-Page Handoff for Editors"
 description: "Copy a one-page YouTube video brief for an editor. See a filled example, asset list, timestamped revision notes and approval checks for the final export."
 category: "Creator Guides"
-draft: true
+draft: false
 ---
 
 “Make it engaging” gives an editor a preference. “Keep the needle visible as it passes through the center hole” gives them a decision they can apply to the timeline. A useful creative brief contains enough of the second kind of instruction that the editor can solve routine problems without waiting for you.

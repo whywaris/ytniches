@@ -2,7 +2,7 @@
 title: "How to Batch Film Three YouTube Videos in One Session"
 description: "Batch film three tutorials with a setup-based shot list, a sample three-hour schedule, continuity notes and a recovery plan for missing footage."
 category: "Creator Guides"
-draft: true
+draft: false
 ---
 
 The real saving in batch filming comes from leaving a difficult setup alone. If three projects all need a perfectly aligned overhead camera, record the overhead work before moving the stand. You can tell three different stories later in the edit.

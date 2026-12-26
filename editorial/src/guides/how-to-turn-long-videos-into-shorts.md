@@ -2,7 +2,7 @@
 title: "How to Turn Long YouTube Videos Into Standalone Shorts"
 description: "Repurpose your own long videos into Shorts using YouTube’s Edit into a Short tool or a fresh vertical edit. Check eligibility, framing, audio and context."
 category: "YouTube Shorts"
-draft: true
+draft: false
 ---
 
 The most watched moment in a long tutorial can make a poor Short if the viewer needs five earlier chapters to understand it. Start with a moment that has a complete beginning and ending. A failed sketchbook page, a protective sheet and a clean second page form a story that needs very little introduction.

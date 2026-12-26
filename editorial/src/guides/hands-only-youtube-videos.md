@@ -2,7 +2,7 @@
 title: "How to Film Hands-Only YouTube Videos With a Phone"
 description: "Film hands-only tutorials with a phone using an overhead setup, consistent directions and a side angle for hidden steps. Includes a two-color cord shot list."
 category: "Faceless YouTube"
-draft: true
+draft: false
 ---
 
 Watch your hands the next time you tie a knot. The instant the cord passes through the loop is often the instant your thumb covers it. A camera directly above the table can faithfully record everything except the one detail a beginner needs.

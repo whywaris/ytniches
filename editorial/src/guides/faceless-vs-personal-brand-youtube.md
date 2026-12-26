@@ -2,7 +2,7 @@
 title: "Faceless vs Personal Brand YouTube Channels: Which Fits You?"
 description: "Compare faceless, on-camera and hybrid YouTube channels with a sample script, privacy checklist, production estimates and a three-video test."
 category: "Faceless YouTube"
-draft: true
+draft: false
 ---
 
 If you teach someone how to tie a knot, they probably need a better view of your fingers. If you teach them how to deliver a wedding toast, they may need to see your expression, posture and timing. The right camera choice depends on what the viewer needs to observe.

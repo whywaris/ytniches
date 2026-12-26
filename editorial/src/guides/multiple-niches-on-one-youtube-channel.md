@@ -2,7 +2,7 @@
 title: "Can You Cover Multiple Niches on One YouTube Channel?"
 description: "Decide whether two topics belong together with a viewer overlap test, sample playlists, a paired upload experiment and practical rules for splitting channels."
 category: "YouTube Niches"
-draft: true
+draft: false
 ---
 
 You can cover multiple niches on one YouTube channel. The harder question is whether a person who enjoyed Tuesday’s lesson has a useful reason to watch Friday’s. A shared subject sometimes hides two different audiences. Two apparently unrelated subjects can solve consecutive steps in the same project.

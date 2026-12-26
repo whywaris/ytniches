@@ -2,7 +2,7 @@
 title: "How to Change Your YouTube Niche Without Losing the Thread"
 description: "Plan a YouTube niche change with a four-upload transition, sample channel update, archive decisions and a way to compare returning and new viewers."
 category: "YouTube Niches"
-draft: true
+draft: false
 ---
 
 A channel about weekend train trips might gradually become a channel about editing travel photos. Someone who watched for train schedules and station walks has a different reason to return from someone trying to correct a blue cast in a photograph. A transition works when both people can see why the next upload belongs.

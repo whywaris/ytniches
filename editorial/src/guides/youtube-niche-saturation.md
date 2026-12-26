@@ -2,7 +2,7 @@
 title: "Is Your YouTube Niche Saturated? A Ten-Video Audit"
 description: "Audit ten competing videos, identify gaps and check your conclusion against a second search before investing in a crowded YouTube niche."
 category: "Niche Research"
-draft: true
+draft: false
 ---
 
 A page full of polished thumbnails can make a niche look closed. Before abandoning it, inspect what each video actually teaches. Ten versions of the same beginner overview leave a different opportunity from ten thorough answers to ten separate problems.

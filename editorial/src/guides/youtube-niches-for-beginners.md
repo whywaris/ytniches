@@ -2,7 +2,7 @@
 title: "YouTube Niches for Beginners: 12 Ideas You Can Film With a Phone"
 description: "Pick a beginner YouTube niche with twelve phone-friendly ideas, a room-by-room filming exercise and a realistic first-week schedule for a solo creator."
 category: "YouTube Niches"
-draft: true
+draft: false
 ---
 
 A good first channel makes use of something you see every day that another person struggles to figure out. A folded sheet of paper, a crowded bookshelf or the shadow from a desk lamp gives you something more useful than a perfect camera setup. You can change one thing and let the viewer see the difference.

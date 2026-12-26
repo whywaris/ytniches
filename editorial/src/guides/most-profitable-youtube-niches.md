@@ -2,7 +2,7 @@
 title: "Most Profitable YouTube Niches? Compare These 8 First"
 description: "Compare eight YouTube niches by earning options, workload and production costs. See how RPM differs from CPM and run a realistic two-channel example."
 category: "YouTube Niches"
-draft: true
+draft: false
 ---
 
 A software tutor can record an entire lesson at a desk. A travel filmmaker might spend two days getting one shot. Even if the travel video brings in more revenue, the tutor could keep more of it.

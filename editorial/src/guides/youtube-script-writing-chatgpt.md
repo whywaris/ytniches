@@ -2,7 +2,7 @@
 title: "How to Write and Fact-Check YouTube Scripts With ChatGPT"
 description: "Use four ChatGPT prompts to turn notes into a YouTube script, verify claims against footage, correct overstatements and prepare a clean voiceover handoff."
 category: "YouTube Automation"
-draft: true
+draft: false
 ---
 
 A writing assistant can turn “the second scan looked brighter” into “this setting improves every photograph.” The sentence sounds confident because the qualifications disappeared. A reliable script process makes those qualifications easy to check before a narrator reads them aloud.

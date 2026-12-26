@@ -2,7 +2,7 @@
 title: "Low-Competition YouTube Niches: How to Test 10 Ideas"
 description: "Check ten possible low-competition YouTube niches with a manual search audit that separates a missing demonstration from missing viewer interest."
 category: "Niche Research"
-draft: true
+draft: false
 ---
 
 The most interesting search result is often a video that almost solves your problem. It shows the right tool, gives the right instructions and cuts away just before the difficult movement. That missing shot can be a better opportunity than a search page with no results at all.

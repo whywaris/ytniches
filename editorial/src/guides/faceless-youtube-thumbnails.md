@@ -2,7 +2,7 @@
 title: "Faceless YouTube Thumbnails: Design and Test Three Concepts"
 description: "Design three faceless YouTube thumbnails from one real example, check them at phone size and interpret YouTube Studio’s A/B test results responsibly."
 category: "Faceless YouTube"
-draft: true
+draft: false
 ---
 
 A compelling faceless thumbnail often comes from the moment just before someone understands the solution. The scan looks clean until you notice the pencil marks have vanished. A drawer fits perfectly until you try to close it. The right image makes that conflict visible in a small rectangle.

@@ -2,7 +2,7 @@
 title: "Faceless YouTube Channel Setup: From Desk to Private Upload"
 description: "Set up a faceless YouTube channel with a clear identity, a privacy-safe recording desk, organized files and a private rehearsal before the first public video."
 category: "Faceless YouTube"
-draft: true
+draft: false
 ---
 
 A faceless channel still needs an identity. Before designing a banner, decide what viewers will recognize in the second episode. It could be a particular drawing style, an overhead desk with a familiar scale marker or the way you reveal a comparison at the end.

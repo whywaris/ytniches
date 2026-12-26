@@ -2,7 +2,7 @@
 title: "30 YouTube Shorts Ideas With an Opening Shot and a Payoff"
 description: "Pick from 30 YouTube Shorts ideas across crafts, gaming, music, photography and everyday experiments. Each includes an opening shot and a visible or audible finish."
 category: "YouTube Shorts"
-draft: true
+draft: false
 ---
 
 If you can sketch the last frame of a Short, you can usually find the first one. Start with the final result, then ask what someone needs to see beforehand to appreciate it. A tiny paper chair is charming. The same chair beside the single ticket it was folded from gives the viewer a puzzle.

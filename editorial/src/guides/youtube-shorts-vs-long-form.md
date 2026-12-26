@@ -2,7 +2,7 @@
 title: "YouTube Shorts vs Long-Form Videos: Choose by Viewer Task"
 description: "Decide between YouTube Shorts and long-form videos with a viewer-task checklist, sample scripts and a fair comparison of performance and production time."
 category: "YouTube Shorts"
-draft: true
+draft: false
 ---
 
 A person wondering whether a piece of white card can brighten a portrait needs one visible comparison. A person trying to photograph someone wearing glasses in a narrow room may need several adjustments and an explanation of glare. Both are interested in lighting. They need different videos.

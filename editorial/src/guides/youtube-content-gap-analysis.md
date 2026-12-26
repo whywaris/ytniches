@@ -2,7 +2,7 @@
 title: "YouTube Content Gap Analysis: Find the Missing Demonstration"
 description: "Turn viewer questions into a YouTube content gap analysis with timestamp notes, a worked audit and a practical way to choose between a new video and an update."
 category: "Niche Research"
-draft: true
+draft: false
 ---
 
 The sentence “just attach the clasp” can hide an entire lesson. A jewelry maker knows which side faces up and how the two ends meet. A beginner sees a jump cut from loose parts to a finished necklace. Both people watched the same tutorial and came away with different amounts of information.

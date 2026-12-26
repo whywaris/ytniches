@@ -2,7 +2,7 @@
 title: "First YouTube Video Ideas: 15 Ways to Start With a Useful Result"
 description: "Pick a first YouTube video from 15 filmable ideas, write the opening, plan the essential shots and run a private viewer test before publishing."
 category: "Creator Guides"
-draft: true
+draft: false
 ---
 
 Your first video has to work for someone who has never heard of you. Show them a small result they can recognize quickly. A viewer who learns how to line up stripes on a shirt pocket already knows something about your channel and how you teach.

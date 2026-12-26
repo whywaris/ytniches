@@ -2,7 +2,7 @@
 title: "YouTube Automation With n8n: Build a Video Review Workflow"
 description: "Build an n8n workflow that checks a video’s review fields, routes incomplete records to Hold and shows a private preview. Includes sample JSON and failure cases."
 category: "YouTube Automation"
-draft: true
+draft: false
 ---
 
 Imagine receiving five video exports on a Friday afternoon. Four have notes about music permission. One has a blank field. The safest place to catch that omission is before anyone opens an upload screen.

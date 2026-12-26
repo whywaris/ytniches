@@ -2,7 +2,7 @@
 title: "YouTube Outlier Videos: Calculate a Baseline and Test the Idea"
 description: "Identify a YouTube outlier video using a median baseline, spreadsheet formulas and equal-age views. Investigate traffic sources before planning a follow-up."
 category: "Niche Research"
-draft: true
+draft: false
 ---
 
 A tutorial with 1,500 views might be the strongest episode on a small channel and a disappointment on a larger one. An outlier is unusual relative to a comparison group you define. The quality of that group matters more than the multiplier in a dashboard.

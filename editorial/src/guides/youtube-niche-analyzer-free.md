@@ -2,7 +2,7 @@
 title: "Free YouTube Niche Analyzer: 7 Tools and a Scoring Sheet"
 description: "Use seven free research tools to compare YouTube niches, check real competition and score three channel ideas with a worked example and reusable worksheet."
 category: "Niche Research"
-draft: true
+draft: false
 ---
 
 A free YouTube niche analyzer can tell you whether a particular question is worth investigating. The hard part is deciding what to count. A hundred videos about photography might include just one that shows how to photograph a mirror without appearing in it.

@@ -2,7 +2,7 @@
 title: "Educational YouTube Channel Ideas: 12 Projects That Teach a Skill"
 description: "Choose an educational YouTube channel idea with twelve project-based examples. Build a three-lesson sequence, write a learner checkpoint and test the result."
 category: "Creator Guides"
-draft: true
+draft: false
 ---
 
 One of the clearest ways to introduce an educational channel is to show what a viewer can make after three lessons. A hand-drawn map, a working paper hinge or a tiny original soundtrack gives the audience something to aim for. It also gives you a way to check your teaching.

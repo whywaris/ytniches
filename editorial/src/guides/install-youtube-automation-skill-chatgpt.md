@@ -2,7 +2,7 @@
 title: "How to Install a YouTube Automation Skill in ChatGPT"
 description: "Install a shared ChatGPT skill or create a YouTube brief writer from scratch. Includes a copyable instruction set, test cases and a Projects fallback."
 category: "YouTube Automation"
-draft: true
+draft: false
 ---
 
 If someone has shared a YouTube automation skill with your eligible ChatGPT workspace, open **Plugins → Skills → Shared with me**, find the skill, open its three-dot menu and choose **Install**. A workspace-wide skill may appear under **Shared by** followed by your workspace name.

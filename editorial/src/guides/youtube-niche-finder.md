@@ -2,7 +2,7 @@
 title: "YouTube Niche Finder: From a Blank Page to Three Pilot Videos"
 description: "Find your YouTube niche using your own questions, materials and available time. Follow a worked example from a messy idea list to a three-video pilot."
 category: "YouTube Niches"
-draft: true
+draft: false
 ---
 
 Open your camera roll, recent project folders or a notebook. Find something you photographed because you wanted to remember how it worked. Now imagine someone asking for help one step before that moment. That person is a better starting point for a channel than a dropdown full of industries.

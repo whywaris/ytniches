@@ -2,7 +2,7 @@
 title: "YouTube Content Pillars: Build a 12-Video Plan for One Audience"
 description: "Turn three recurring viewer questions into a 12-video YouTube plan, classify ambiguous ideas and compare results without letting one unusual hit dominate."
 category: "Creator Guides"
-draft: true
+draft: false
 ---
 
 A content pillar is a recurring reason someone comes to your channel. For a home recording audience, the reasons might be capturing a clean performance, choosing the right take and making the final mix easier to hear. Tutorials, comparisons and Shorts are ways to present those ideas.

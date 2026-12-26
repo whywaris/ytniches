@@ -2,7 +2,7 @@
 title: "How to Edit Faceless YouTube Videos Without Repetitive B-Roll"
 description: "Edit faceless YouTube videos around original evidence with a sample timeline, voiceover cleanup method, diagram checklist and practical rights review."
 category: "Faceless YouTube"
-draft: true
+draft: false
 ---
 
 Mute a rough cut and watch the first minute. If the screen cycles through desks, stock footage and people wearing headphones, can you still tell what the episode is about? The fastest improvement may be to remove some of those clips and stay longer on the object that matters.

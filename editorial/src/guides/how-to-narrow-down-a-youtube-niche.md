@@ -2,7 +2,7 @@
 title: "How to Narrow Your YouTube Niche Without Running Out of Ideas"
 description: "Narrow a broad YouTube topic into a clear channel promise, then check it against twelve episode ideas and learn which limits to remove when you get stuck."
 category: "YouTube Niches"
-draft: true
+draft: false
 ---
 
 Open a notebook and write the last three questions somebody asked you about your hobby. Which words keep appearing? “I only have one pan,” “I only have twenty minutes” and “I only cook for myself” tell you more about a cooking channel's potential audience than the names of three favorite dishes.

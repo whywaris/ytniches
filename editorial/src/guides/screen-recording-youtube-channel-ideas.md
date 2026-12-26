@@ -2,7 +2,7 @@
 title: "Screen Recording YouTube Channel Ideas: 15 Teachable Series"
 description: "Choose from 15 screen recording YouTube channel ideas and build a small series with practice files, visible cursor movements and version-aware descriptions."
 category: "Faceless YouTube"
-draft: true
+draft: false
 ---
 
 A screen recording becomes a lesson when the person watching can reproduce a visible change. “Learn spreadsheets” gives you a lot to cover. “Find the missing name on a volunteer schedule” gives you a starting file, a mistake and a finish line.

@@ -2,7 +2,7 @@
 title: "YouTube Niches: 100 Channel Ideas and Your First Video"
 description: "Explore 100 YouTube niches with a first video for each, then use a simple scoring sheet and three pilot episodes to choose a channel you can sustain."
 category: "YouTube Niches"
-draft: true
+draft: false
 ---
 
 A good YouTube niche gives the same person a reason to watch several different videos. “Photography” tells us what you like. “Phone photography for people selling handmade goods” tells us who will watch, what equipment they have and what problem you can solve next.

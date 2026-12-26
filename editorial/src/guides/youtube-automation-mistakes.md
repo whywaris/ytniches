@@ -2,7 +2,7 @@
 title: "12 YouTube Automation Mistakes and How to Catch Them Early"
 description: "Audit a YouTube automation workflow for duplicate uploads, weak sourcing, missing rights, caption errors and accidental releases with twelve practical checks."
 category: "YouTube Automation"
-draft: true
+draft: false
 ---
 
 An automation problem often starts before the software runs. A column called “done” might mean the script is finished to a writer, the video is exported to an editor and the upload is approved to a channel manager. One innocent checkmark can trigger three incompatible decisions.
