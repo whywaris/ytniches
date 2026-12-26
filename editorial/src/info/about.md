@@ -16,4 +16,4 @@ YTNiches is a guide library for creators deciding what to film next. We focus on
 
 ## Who writes the guides?
 
-Read the [YTNiches publication profile](/authors/) for authorship and AI use, or see our [editorial policy](/editorial-policy/) for sourcing and corrections. You can [contact us](/contact/) about any guide.
+[Lia Foster](/authors/) owns YTNiches and writes its guides. See our [editorial policy](/editorial-policy/) for sourcing and corrections. You can [contact us](/contact/) about any guide.

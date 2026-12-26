@@ -13,4 +13,17 @@ import {ArrowRight,Sparkles} from 'lucide-astro'
 <div class="bar"><h2><Sparkles color="#285bff"/> Featured guides</h2><a class="more" href="/blog/">View all guides <ArrowRight size={18}/></a></div>
 <Cards items={[posts[0],posts[2],posts[8]]}/>
 <h2>Browse by topic</h2><div class="chips">{topics.map(t=><a href={'/'+slug(t)+'/'}>{t}</a>)}</div>
-<h2>Research your niche</h2><Cards items={[posts[1],posts[3],posts[4]]}/></Layout>
+<h2>Research your niche</h2><Cards items={[posts[1],posts[3],posts[4]]}/><section class="ideas">
+<h2>What could you film this weekend?</h2>
+<p class="summary">Start with a format you can make at home. Each idea below gives the same viewer a reason to come back for a second video.</p>
+{[
+ ['Hands only','Paper crafts for beginners','Fold a gift box from one sheet of paper.','Make a lid that fits without tape.','hands-only-youtube-videos'],
+ ['Screen recording','Spreadsheets for book clubs','Build a shared reading list with a genre filter.','Add a voting column to pick next month’s book.','screen-recording-youtube-channel-ideas'],
+ ['Phone camera','Small-space photography','Use a window to light a handmade mug.','Tame reflections with a sheet of white card.','youtube-niches-for-beginners']
+].map(([format,niche,first,next,id])=><div class="idea"><div><small>{format}</small><h3>{niche}</h3></div><p><b>First video</b>{first}</p><p><b>Follow-up</b>{next}</p><a class="more" href={'/blog/'+id+'/'}>See guide <ArrowRight size={16}/></a></div>)}
+</section>
+<h2>Plan your first three uploads</h2>
+<p class="summary">Choose a question, outline a series and set up one filming session. These guides take you from a blank page to a recording plan.</p>
+<Cards items={[posts[43],posts[45],posts[47]]}/>
+<section class="meet"><img src="/lia-foster.webp" alt="Lia Foster" loading="lazy" width="158" height="158"/><div><small>Meet the author</small><h2>Lia Foster</h2><p class="summary">Lia owns YTNiches and writes about finding a channel topic, testing video ideas and building a production routine that fits your week.</p><a class="more" href="/authors/">Read Lia’s profile <ArrowRight size={17}/></a></div></section>
+</Layout>

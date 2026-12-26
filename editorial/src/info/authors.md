@@ -1,10 +1,14 @@
 ---
-title: YTNiches
-desc: Meet the publication behind the YTNiches guides and learn how AI contributes to the articles and illustrations.
+title: Lia Foster
+desc: Meet Lia Foster, owner and author of YTNiches. Explore her guides to YouTube niche selection, faceless formats and planning your first videos.
 ---
-**Publication profile · YouTube niche research and video production**
+**Owner and author of YTNiches**
 
-YTNiches is the publication credited on these guides. The collection covers audience research, channel formats, scripting, editing and production systems. The byline identifies the publication responsible for the material.
+Lia Foster writes about choosing a YouTube audience and turning one useful idea into a series. Her guides cover niche research, faceless production, Shorts and the decisions creators can make before they invest in equipment.
+
+## Where to start
+
+Pick a question you can answer on camera this week. For example, if you teach phone photography, show how moving a desk lamp changes glare on a product. Then film a second lesson on keeping the background white. Both videos help the same person with a different part of the same job.
 
 ## How we use AI
 

@@ -21,7 +21,7 @@ const {title,desc="Explore practical guides to finding a YouTube niche, planning
 <footer><div class="wrap foot">
 <div><a class="logo" href="/">YTNiches</a><p>Practical guides for planning your next YouTube video.</p></div>
 <div><b>Explore</b><a href="/blog/">All guides</a><a href="/youtube-niches/">YouTube niches</a><a href="/faceless-youtube/">Faceless YouTube</a><a href="/youtube-automation/">Automation</a></div>
-<div><b>Publication</b><a href="/about/">About us</a><a href="/authors/">Authorship</a><a href="/editorial-policy/">Editorial policy</a><a href="/contact/">Contact us</a></div>
+<div><b>Publication</b><a href="/about/">About us</a><a href="/authors/">Lia Foster</a><a href="/editorial-policy/">Editorial policy</a><a href="/contact/">Contact us</a></div>
 <div><b>Policies</b><a href="/privacy-policy/">Privacy policy</a><a href="/terms/">Terms and conditions</a><a href="/disclaimer/">Disclaimer</a></div>
 </div></footer>
 <dialog><form method="dialog" class="row"><Search/><input type="text" placeholder="Search all 50 guides" aria-label="Search" autofocus/><button aria-label="Close"><X/></button></form><div id="results">{posts.map(p=><a href={p.url} data-key={[p.title,p.desc,p.query,p.cat].join(' ').toLowerCase()}>{p.title}</a>)}<p hidden>No matching guides. Try “faceless”.</p></div></dialog>

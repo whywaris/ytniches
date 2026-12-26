@@ -27,6 +27,7 @@ const descriptions={
 }
 ---
 {file?<Layout title={file.frontmatter.title} desc={file.frontmatter.desc}>
-<article class="info"><small><a href="/">YTNiches</a> / Publication</small>
+<article class="info"><small><a href="/">YTNiches</a> / {file.frontmatter.title==="Lia Foster"?"Author":"Publication"}</small>
+{Astro.url.pathname==="/authors/" && <img src="/lia-foster.webp" alt="Lia Foster" class="portrait" width="180" height="180"/>}
 <h1>{file.frontmatter.title}</h1><Content/></article></Layout>:
 <Layout title={headings[t]} desc={descriptions[t]}><h1>{headings[t]}</h1><p class="summary">{descriptions[t]}</p><div class="chips"><a href="/blog/">All guides</a>{topics.map(c=><a href={'/'+slug(c)+'/'}>{c}</a>)}</div><Cards items={posts.filter(p=>t==='All guides'||p.cat===t)}/></Layout>}

@@ -10,7 +10,7 @@ For platform rules and feature availability, we prioritize YouTube Help and the 
 
 ## AI and publication review
 
-We use AI for drafting, editing and illustration. Before publication, our standard is to check factual claims against sources, test instructions where possible, flag limitations and remove unsupported claims of firsthand experience. See our [publication profile](/authors/).
+We use AI for drafting, editing and illustration. Before publication, our standard is to check factual claims against sources, test instructions where possible, flag limitations and remove unsupported claims of firsthand experience. See our [author profile](/authors/).
 
 ## Links and commercial relationships
 

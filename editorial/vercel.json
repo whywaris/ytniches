@@ -1,4 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [{
+    "source": "/:path*",
+    "has": [{"type":"host","value":"www.ytniches.com"}],
+    "destination": "https://ytniches.com/:path*",
+    "permanent": true
+  }]
 }
