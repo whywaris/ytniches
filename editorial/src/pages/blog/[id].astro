@@ -9,7 +9,7 @@ return posts.map(p=>{const id=p.url.split('/')[2];return {params:{id},props:{p,f
 const {p,file}=Astro.props
 const {Content,getHeadings}=file
 ---
-<Layout title={p.title} desc={p.desc}><progress aria-label="Reading progress" max="1" value="0"></progress><section class="intro"><small><a href="/blog/">Guides</a> / <a href={'/'+slug(p.cat)+'/'}>{p.cat}</a> · {p.time} min read</small>
+<Layout title={p.title} desc={p.desc}><progress aria-label="Reading progress" max="1" value="0"></progress><section class="intro"><small><a href="/">Home</a> / <a href="/blog/">All guides</a> / <a href={'/'+slug(p.cat)+'/'}>{p.cat}</a> · {p.time} min read</small>
 <h1>{p.title}</h1><p>{p.desc}</p><small>By <a href="/authors/">YTNiches</a> · <a href="/editorial-policy/">Editorial policy</a></small><img class="guideCover" src={p.cover} alt={p.alt} width="1200" height="630" fetchpriority="high"/></section>
 <div class="reading"><aside><details open><summary>On this page</summary>{getHeadings().filter(h=>h.depth===2).map(h=><a href={'#'+h.slug}>{h.text}</a>)}</details></aside><article id="guide" data-pagefind-body><Content/></article></div>
 <h2>Related guides</h2><Cards items={p.related.map(url=>posts.find(a=>a.url===url))}/></Layout>

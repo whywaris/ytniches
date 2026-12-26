@@ -7,6 +7,15 @@ const pages=Object.entries(files).map(([path,file])=>({params:{section:path.spli
 return pages.concat(['All guides',...topics].map(t=>({params:{section:t==='All guides'?'blog':slug(t)},props:{t}})))}
 const {t,file}=Astro.props
 const Content=file?.Content
+const headings={
+ 'All guides':'YouTube Guides for Creators',
+ 'YouTube Niches':'YouTube Niche Ideas and Selection Guides',
+ 'Faceless YouTube':'Faceless YouTube Channel Guides',
+ 'YouTube Automation':'YouTube Automation Guides and Workflows',
+ 'Niche Research':'YouTube Niche Research Methods and Tools',
+ 'YouTube Shorts':'YouTube Shorts Ideas and Production Guides',
+ 'Creator Guides':'YouTube Video Planning and Production'
+}
 const descriptions={
  'All guides':'Browse all 50 YouTube guides by topic, from selecting your first niche to scripting, editing and testing a series.',
  'YouTube Niches':'Compare YouTube channel ideas, narrow your audience and test whether a niche can support a full series of videos.',
@@ -20,4 +29,4 @@ const descriptions={
 {file?<Layout title={file.frontmatter.title} desc={file.frontmatter.desc}>
 <article class="info"><small><a href="/">YTNiches</a> / Publication</small>
 <h1>{file.frontmatter.title}</h1><Content/></article></Layout>:
-<Layout title={t} desc={descriptions[t]}><h1>{t}</h1><div class="chips"><a href="/blog/">All guides</a>{topics.map(c=><a href={'/'+slug(c)+'/'}>{c}</a>)}</div><Cards items={posts.filter(p=>t==='All guides'||p.cat===t)}/></Layout>}
+<Layout title={headings[t]} desc={descriptions[t]}><h1>{headings[t]}</h1><p class="summary">{descriptions[t]}</p><div class="chips"><a href="/blog/">All guides</a>{topics.map(c=><a href={'/'+slug(c)+'/'}>{c}</a>)}</div><Cards items={posts.filter(p=>t==='All guides'||p.cat===t)}/></Layout>}

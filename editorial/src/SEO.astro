@@ -24,7 +24,8 @@ if(crumbs.length>1)graph.push({'@type':'BreadcrumbList',itemListElement:crumbs.m
 }))})
 const token=import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION
 ---
-<title>{title} | YTNiches</title>
+<title>{post?.seoTitle ?? title}{title==='YTNiches'?'':' | YTNiches'}</title>
+{import.meta.env.INDEX_SITE && <link rel="sitemap" type="application/xml" href={abs('/sitemap.xml')}/>}
 <meta name="description" content={desc}/>
 <meta name="robots" content={import.meta.env.INDEX_SITE?'index,follow,max-image-preview:large':'noindex,nofollow'}/>
 <link rel="canonical" href={url}/>

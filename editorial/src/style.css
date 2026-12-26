@@ -20,3 +20,4 @@ article a{text-underline-offset:3px}
 .info{margin:60px auto}.info h1{margin:18px 0 32px}.info h2{font-size:26px}.info li{margin:12px 0}.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;padding:52px 0;color:#4c586e;font-size:14px}.foot div{display:flex;flex-direction:column;gap:15px;align-items:start}.foot b,.foot .logo{color:#101529}.foot p{max-width:225px;line-height:1.6;margin:0}.intro small a:hover{text-decoration:underline}blockquote p:last-child{margin-bottom:0}
 @media(max-width:800px){.foot{grid-template-columns:1fr 1fr;gap:30px 16px}.info{margin:32px auto}.info h2{font-size:22px}}
 .cover{aspect-ratio:1200/630}.cover img,.guideCover{width:100%;height:auto;display:block}.guideCover{max-width:820px;margin:30px auto 0;border-radius:20px}@media(prefers-reduced-motion:no-preference){.cover img{transition:transform .25s}.card:hover img{transform:scale(1.04)}}
+.summary{max-width:700px;line-height:1.65;color:#4c586e;font-size:18px}
