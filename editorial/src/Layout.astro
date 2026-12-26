@@ -1,0 +1,44 @@
+---
+import SEO from './SEO.astro'
+import '@fontsource-variable/inter'
+import '@fontsource-variable/plus-jakarta-sans'
+import './style.css'
+import {Search,ChevronDown,ArrowUpRight,Menu,X} from 'lucide-astro'
+import {topics,slug,posts} from './lib'
+const {title,desc="Explore practical guides to finding a YouTube niche, planning videos and building a channel."}=Astro.props
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><link rel="icon" href="/icon.svg"/><SEO title={title} desc={desc}/></head>
+<body><header><div class="wrap bar">
+<a class="logo" href="/"><svg width="42" height="40" viewBox="0 0 42 40"><rect x="3" y="6" width="32" height="25" rx="8" fill="#a5c1ff" transform="rotate(-16 19 19)"/><rect x="6" y="10" width="35" height="26" rx="8" fill="#265aff"/><path fill="white" d="M20 16L31 23L20 30Z"/></svg>YTNiches</a>
+<nav id="primary"><a href="/">Home</a><details><summary>Topics <ChevronDown size={16}/></summary><aside>{topics.map(t=><a href={'/'+slug(t)+'/'}>{t}</a>)}</aside></details><a href="/blog/">All guides</a><a href="/about/">About</a></nav>
+<div class="row"><button id="find" aria-label="Search guides"><Search size={21}/></button><a class="btn" href={posts[0].url}>Start here <ArrowUpRight size={18}/></a><button id="menu" aria-expanded="false" aria-controls="primary" aria-label="Toggle menu"><Menu/></button></div>
+</div></header>
+<main class="wrap"><slot/></main>
+<footer><div class="wrap foot">
+<div><a class="logo" href="/">YTNiches</a><p>Practical guides for planning your next YouTube video.</p></div>
+<div><b>Explore</b><a href="/blog/">All guides</a><a href="/youtube-niches/">YouTube niches</a><a href="/faceless-youtube/">Faceless YouTube</a><a href="/youtube-automation/">Automation</a></div>
+<div><b>Publication</b><a href="/about/">About us</a><a href="/authors/">Authorship</a><a href="/editorial-policy/">Editorial policy</a><a href="/contact/">Contact us</a></div>
+<div><b>Policies</b><a href="/privacy-policy/">Privacy policy</a><a href="/terms/">Terms and conditions</a><a href="/disclaimer/">Disclaimer</a></div>
+</div></footer>
+<dialog><form method="dialog" class="row"><Search/><input type="text" placeholder="Search all 50 guides" aria-label="Search" autofocus/><button aria-label="Close"><X/></button></form><div id="results">{posts.map(p=><a href={p.url} data-key={[p.title,p.desc,p.query,p.cat].join(' ').toLowerCase()}>{p.title}</a>)}<p hidden>No matching guides. Try “faceless”.</p></div></dialog>
+<script>
+const d=document.querySelector('dialog')!,q=d.querySelector('input')!,nav=document.querySelector('nav')!
+const menu=document.querySelector('#menu')!
+function toggle(open:boolean){
+ nav.classList.toggle('open',open)
+ menu.setAttribute('aria-expanded',String(open))
+}
+menu.addEventListener('click',()=>toggle(!nav.classList.contains('open')))
+document.addEventListener('click',e=>{if(!(e.target as Element).closest('nav,#menu'))toggle(false)})
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&!d.open){
+ const topics=nav.querySelector('details')!
+ if(topics.open){topics.open=false;topics.querySelector('summary')!.focus()}
+ else if(nav.classList.contains('open')){toggle(false);(menu as HTMLElement).focus()}
+ }
+})
+document.querySelector('#find')!.addEventListener('click',()=>d.showModal())
+document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key==='k'){e.preventDefault();d.showModal()}})
+document.addEventListener('click',e=>{if(!(e.target as Element).closest('details')) nav.querySelector('details')!.open=false})
+q.oninput=()=>{for(const a of d.querySelectorAll('a'))a.hidden=!q.value.toLowerCase().split(/\s+/).every(w=>a.dataset.key!.includes(w));d.querySelector('p')!.hidden=!!d.querySelector('a:not([hidden])')}
+</script></body></html>

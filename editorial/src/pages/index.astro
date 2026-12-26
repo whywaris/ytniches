@@ -1,0 +1,16 @@
+---
+import Layout from '../Layout.astro'
+import Cards from '../Cards.astro'
+import {posts,topics,slug} from '../lib'
+import {Image} from 'astro:assets'
+import hero from '../hero.png'
+import {ArrowRight,Sparkles} from 'lucide-astro'
+---
+<Layout title="Find Your Next YouTube Niche"><section class="hero"><div><h1>Find your next<br/><em>YouTube niche.</em></h1>
+<p>Explore channel ideas, compare niches, and plan your first videos with practical guides for YouTube creators.</p>
+<a class="btn big" href="/blog/">Explore guides <ArrowRight size={20}/></a></div>
+<Image src={hero} alt="" loading="eager" fetchpriority="high" widths={[350,550,700,1080]} sizes="(max-width:650px) min(90vw,350px), (max-width:1266px) 44vw, 551px" width={1080} format="webp"/></section>
+<div class="bar"><h2><Sparkles color="#285bff"/> Featured guides</h2><a class="more" href="/blog/">View all guides <ArrowRight size={18}/></a></div>
+<Cards items={[posts[0],posts[2],posts[8]]}/>
+<h2>Browse by topic</h2><div class="chips">{topics.map(t=><a href={'/'+slug(t)+'/'}>{t}</a>)}</div>
+<h2>Research your niche</h2><Cards items={[posts[1],posts[3],posts[4]]}/></Layout>

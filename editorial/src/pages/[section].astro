@@ -1,0 +1,23 @@
+---
+import Layout from '../Layout.astro'
+import Cards from '../Cards.astro'
+import {posts,topics,slug} from '../lib'
+export function getStaticPaths(){const files=import.meta.glob('../info/*.md',{eager:true})
+const pages=Object.entries(files).map(([path,file])=>({params:{section:path.split('/').pop().slice(0,-3)},props:{file}}))
+return pages.concat(['All guides',...topics].map(t=>({params:{section:t==='All guides'?'blog':slug(t)},props:{t}})))}
+const {t,file}=Astro.props
+const Content=file?.Content
+const descriptions={
+ 'All guides':'Browse all 50 YouTube guides by topic, from selecting your first niche to scripting, editing and testing a series.',
+ 'YouTube Niches':'Compare YouTube channel ideas, narrow your audience and test whether a niche can support a full series of videos.',
+ 'Faceless YouTube':'Plan a faceless channel with examples of scripts, recording setups and visual storytelling techniques.',
+ 'Niche Research':'Use free tools and practical worksheets to compare channel ideas, investigate demand and spot gaps in existing videos.',
+ 'YouTube Automation':'Build a repeatable YouTube workflow with production briefs, software comparisons and review steps for automated tasks.',
+ 'YouTube Shorts':'Explore Shorts hooks, loops and editing choices. Learn how to compare short videos with longer tutorials.',
+ 'Creator Guides':'Plan YouTube videos, write production briefs and organize playlists around what viewers want to learn next.'
+}
+---
+{file?<Layout title={file.frontmatter.title} desc={file.frontmatter.desc}>
+<article class="info"><small><a href="/">YTNiches</a> / Publication</small>
+<h1>{file.frontmatter.title}</h1><Content/></article></Layout>:
+<Layout title={t} desc={descriptions[t]}><h1>{t}</h1><div class="chips"><a href="/blog/">All guides</a>{topics.map(c=><a href={'/'+slug(c)+'/'}>{c}</a>)}</div><Cards items={posts.filter(p=>t==='All guides'||p.cat===t)}/></Layout>}

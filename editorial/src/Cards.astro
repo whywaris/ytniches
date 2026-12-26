@@ -1,0 +1,7 @@
+---
+const {items}=Astro.props
+---
+<div class="grid">{items.map(p=>
+<a class="card" href={p.url}>
+<div class="cover"><img src={p.cover} alt={p.alt} width="1200" height="630" loading="lazy" decoding="async"/></div>
+<small>{p.cat} <span> · &nbsp; {p.time} min read</span></small><h3>{p.title}</h3></a>)}</div>

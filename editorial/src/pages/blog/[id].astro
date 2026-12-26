@@ -1,0 +1,37 @@
+---
+import Layout from '../../Layout.astro'
+import Cards from '../../Cards.astro'
+import {posts,slug} from '../../lib'
+export function getStaticPaths(){
+const files=import.meta.glob('../../guides/*.md',{eager:true})
+return posts.map(p=>{const id=p.url.split('/')[2];return {params:{id},props:{p,file:files['../../guides/'+id+'.md']}}})
+}
+const {p,file}=Astro.props
+const {Content,getHeadings}=file
+---
+<Layout title={p.title} desc={p.desc}><progress aria-label="Reading progress" max="1" value="0"></progress><section class="intro"><small><a href="/blog/">Guides</a> / <a href={'/'+slug(p.cat)+'/'}>{p.cat}</a> · {p.time} min read</small>
+<h1>{p.title}</h1><p>{p.desc}</p><small>By <a href="/authors/">YTNiches</a> · <a href="/editorial-policy/">Editorial policy</a></small><img class="guideCover" src={p.cover} alt={p.alt} width="1200" height="630" fetchpriority="high"/></section>
+<div class="reading"><aside><details open><summary>On this page</summary>{getHeadings().filter(h=>h.depth===2).map(h=><a href={'#'+h.slug}>{h.text}</a>)}</details></aside><article id="guide" data-pagefind-body><Content/></article></div>
+<h2>Related guides</h2><Cards items={p.related.map(url=>posts.find(a=>a.url===url))}/></Layout>
+
+<script>
+const article=document.querySelector('article')!
+const progress=document.querySelector('progress')!
+const outline=document.querySelector('.reading details') as HTMLDetailsElement
+const links=[...outline.querySelectorAll('a')]
+const sections=[...article.querySelectorAll('h2')]
+const mobile=matchMedia('(max-width:850px)')
+outline.open=!mobile.matches
+outline.addEventListener('click',e=>{
+ if(mobile.matches && (e.target as Element).closest('a'))outline.open=false
+})
+function update(){
+ const rect=article.getBoundingClientRect()
+ progress.value=Math.min(1,Math.max(0,-rect.top/Math.max(1,rect.height-innerHeight)))
+ const current=sections.filter(h=>h.getBoundingClientRect().top<=100).length-1
+ links.forEach((a,i)=>{if(i===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})
+}
+addEventListener('scroll',update,{passive:true})
+addEventListener('resize',update)
+update()
+</script>

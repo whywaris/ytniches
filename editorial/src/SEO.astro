@@ -1,0 +1,46 @@
+---
+import {posts,slug} from './lib'
+import {getImage} from 'astro:assets'
+import hero from './hero.png'
+const {title,desc}=Astro.props
+const path=Astro.url.pathname
+const post=posts.find(p=>p.url===path)
+const abs=(path:string)=>new URL(path,Astro.site).href
+const url=abs(path)
+const image=post?abs(post.cover):abs((await getImage({src:hero,width:1200,height:900,format:'jpg',quality:85})).src)
+const brand={ '@type':'Organization',name:'YTNiches',url:abs('/') }
+const crumbs=[['Home','/']]
+if(post) crumbs.push(['All guides','/blog/'],[post.cat,'/'+slug(post.cat)+'/'])
+if(path!=='/') crumbs.push([title,path])
+const pageTypes={'/':'WebSite','/about/':'AboutPage','/contact/':'ContactPage','/authors/':'ProfilePage'}
+const graph:any[]=[{
+ '@type':post?'BlogPosting':(pageTypes[path] || (['/privacy-policy/','/terms/','/disclaimer/','/editorial-policy/'].includes(path)?'WebPage':'CollectionPage')),
+ name:path==='/'?'YTNiches':title,url,description:desc,image,inLanguage:'en',publisher:brand,
+ ...(path==='/authors/'?{mainEntity:brand}:{}),
+ ...(post?{author:{...brand,url:abs('/authors/')},headline:title,articleSection:post.cat,mainEntityOfPage:url}:{})
+}]
+if(crumbs.length>1)graph.push({'@type':'BreadcrumbList',itemListElement:crumbs.map(([name,route],i)=>({
+ '@type':'ListItem',position:i+1,name,item:abs(route)
+}))})
+const token=import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION
+---
+<title>{title} | YTNiches</title>
+<meta name="description" content={desc}/>
+<meta name="robots" content={import.meta.env.INDEX_SITE?'index,follow,max-image-preview:large':'noindex,nofollow'}/>
+<link rel="canonical" href={url}/>
+{token && <meta name="google-site-verification" content={token}/>}
+<meta property="og:type" content={post?'article':'website'}/>
+<meta property="og:site_name" content="YTNiches"/>
+<meta property="og:url" content={url}/>
+<meta property="og:title" content={title}/>
+<meta property="og:description" content={desc}/>
+<meta property="og:image" content={image}/>
+<meta property="og:image:alt" content={post?.alt ?? "YTNiches creator looking through a telescope"}/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content={image}/>
+<meta name="twitter:image:alt" content={post?.alt ?? "YTNiches creator looking through a telescope"}/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content={post?"630":"900"}/>
+<meta name="twitter:title" content={title}/>
+<meta name="twitter:description" content={desc}/>
+<script type="application/ld+json" is:inline set:html={JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')}/>
