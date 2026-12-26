@@ -7,7 +7,11 @@ import {Search,ChevronDown,ArrowUpRight,Menu,X} from 'lucide-astro'
 import {topics,slug,posts} from './lib'
 const {title,desc="Explore practical guides to finding a YouTube niche, planning videos and building a channel."}=Astro.props
 ---
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><link rel="icon" href="/icon.svg"/><SEO title={title} desc={desc}/></head>
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><link rel="icon" href="/icon.svg"/><SEO title={title} desc={desc}/>
+{import.meta.env.INDEX_SITE && (
+  <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5229999645121370" crossorigin="anonymous"></script>
+)}
+</head>
 <body><header><div class="wrap bar">
 <a class="logo" href="/"><svg width="42" height="40" viewBox="0 0 42 40"><rect x="3" y="6" width="32" height="25" rx="8" fill="#a5c1ff" transform="rotate(-16 19 19)"/><rect x="6" y="10" width="35" height="26" rx="8" fill="#265aff"/><path fill="white" d="M20 16L31 23L20 30Z"/></svg>YTNiches</a>
 <nav id="primary"><a href="/">Home</a><details><summary>Topics <ChevronDown size={16}/></summary><aside>{topics.map(t=><a href={'/'+slug(t)+'/'}>{t}</a>)}</aside></details><a href="/blog/">All guides</a><a href="/about/">About</a></nav>

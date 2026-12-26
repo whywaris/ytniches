@@ -12,7 +12,9 @@ Guide search filters titles, descriptions and keywords in your browser. Typing a
 
 ## Cookies and advertising
 
-The guide library currently runs no advertising or analytics scripts and sets no advertising cookies. Infrastructure providers may use security measures to protect the service. If we introduce advertising or analytics, we will update this notice and provide consent controls where required before activating those features.
+The public site uses Google AdSense. Google and its partners may process your IP address, browser information, page URL and device identifiers to deliver and measure ads and detect fraud. They may use cookies to personalize ads based on visits to this and other sites, depending on your choices and applicable law. Preview builds do not load AdSense.
+
+Learn [how Google uses information from partner sites](https://policies.google.com/technologies/partner-sites). You can manage personalized advertising in [My Ad Center](https://myadcenter.google.com/) and control cookies through your browser settings.
 
 ## Email and retention
 
