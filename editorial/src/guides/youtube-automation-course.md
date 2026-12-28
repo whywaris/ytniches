@@ -27,6 +27,12 @@ Open the folder in a thumbnail view and check that no personal path, location da
 
 These times are a planning exercise. Repeat the recording if a viewer cannot see the step that proves your point.
 
+### A rehearsal with one file
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-automation-course.svg" alt="Record a take → Label the export → Ask for approval"><ol><li>Record a take</li><li>Label the export</li><li>Ask for approval</li></ol></div>
+
+Send a reviewer only the project sheet. If they need to ask which export to watch, put the file link beside the version field and repeat the exercise.
+
 ## Lesson 1 — map the work before choosing software
 
 Draw five columns on paper or create a Status field in your sheet. Use Idea, Brief ready, Recorded, Reviewed and Released. Create a row for Photo 01 and put it in Idea. Moving a row means something verifiable changed.

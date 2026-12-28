@@ -1,0 +1,52 @@
+---
+const factors = [
+ ['Need','No requests','One request','Independent requests'],
+ ['Gap','Already answered','Unclear step','Missing demonstration'],
+ ['Access × 2','Unavailable','Occasional','Can film this week'],
+ ['Range','One result','Two tasks','Three or more follow-ups']
+]
+---
+<section id="score" class="score">
+<h2>Compare three niche ideas</h2>
+<p>Use the evidence you collected above. Access counts twice. A score measures how practical an idea is for you to film. It cannot predict views or earnings.</p>
+<noscript>Use the downloadable worksheet below to score your ideas without JavaScript.</noscript>
+<form autocomplete="off">
+{[1,2,3].map(i=><fieldset>
+<legend>Idea {i}</legend>
+<label>Topic<input type="text" placeholder="Your channel idea" maxlength="80"/></label>
+{factors.map(([name,...levels])=><label>{name}<select>
+<option value="">Choose evidence</option>
+{levels.map((l,j)=><option value={j}>{j} · {l}</option>)}
+</select></label>)}
+<label class="confirm"><input type="checkbox"/> I have the necessary permissions</label>
+<output aria-live="polite">Choose all four scores</output>
+</fieldset>)}
+<div class="chips"><button class="btn" type="reset">Clear scores</button><a href="/resources/shortlist.csv" download>Download worksheet</a></div>
+</form>
+<small>Entries stay in this tab and clear on reload.</small>
+</section>
+<script>
+const form=document.querySelector<HTMLFormElement>('#score form')!
+function calculate(){
+ for(const row of form.querySelectorAll('fieldset')){
+  const scores=Array.from(row.querySelectorAll('select'),el=>el.value)
+  const [need,gap,access,range]=scores.map(Number)
+  const allowed=row.querySelector<HTMLInputElement>('[type=checkbox]')!.checked
+  row.querySelector('output')!.value=scores.includes('')?'Choose all four scores':
+   !allowed?'Hold for permission':(need+gap+2*access+range)+' / 10'+(access===0?' · Resolve access first':'')
+ }
+}
+form.addEventListener('change',calculate)
+form.addEventListener('reset',()=>requestAnimationFrame(calculate))
+calculate()
+</script>
+<style>
+.score{border-top:1px solid #ccd7f2;margin-top:36px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,212px),1fr));gap:12px}
+fieldset{min-width:0;margin:0;background:#f3f6ff;border:1px solid #d5dfff;padding:14px;border-radius:15px}
+legend,output{color:#163cae;font-weight:700}
+label,output{display:block;font-size:14px;margin:9px 0}
+input[type=text],select{width:100%;font-size:14px;padding:9px 6px;border:1px solid #abb9d8;background:white;border-radius:7px;color:inherit}
+.confirm{line-height:1.45}
+.chips{grid-column:1/-1;margin:8px 0}
+</style>

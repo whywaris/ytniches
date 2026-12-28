@@ -25,6 +25,12 @@ Sort tangles during threading separately from tangles after several stitches. Fi
 
 Turn the verified issue into a title using the viewer’s vocabulary. Add a link to the relevant lesson on your original video. Keep usernames and private details out of your production notes.
 
+### Turn frustration into a test
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-video-ideas-from-comments.svg" alt="Thread tangles → Change tension → Repeat the stitch"><ol><li>Thread tangles</li><li>Change tension</li><li>Repeat the stitch</li></ol></div>
+
+Use [gap analysis](/blog/youtube-content-gap-analysis/) to find the setup step earlier videos leave out. In your [shooting brief](/blog/youtube-video-brief-template/), specify the fabric and thread so the demonstration answers the original question.
+
 ## Build a private question log
 
 Start with comments on one upload. Read enough of each thread to understand whether the problem has already been answered. Assign an internal ID to the observation. Copy only the minimum information needed to reproduce it and remove identifying details. Avoid exporting personal stories or private contact information into a shared planning tool.

@@ -29,6 +29,12 @@ Keep “Pull the blue thread” together. Place “under the loop” on the next
 
 Burned-in text stays on the picture. A separate caption track can be switched on by viewers. Preview both together to catch collisions. Test with sound off and correct timings before export.
 
+### Protect the key word
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-shorts-caption-tips.svg" alt="Read the phrase → Check the action → Split at a pause"><ol><li>Read the phrase</li><li>Check the action</li><li>Split at a pause</li></ol></div>
+
+Return to your [shot plan](/blog/youtube-shorts-storyboard/) when a caption hides the crossing cord. For a [silent tutorial](/blog/youtube-videos-without-talking/), repeat the test without relying on a voice to supply the missing direction.
+
 ## Write captions around complete thoughts
 
 Take the sentence “Before you tighten it, pull the striped cord beneath the loose loop and keep the short end visible.” The viewer needs to understand three decisions. Divide the instruction where the movement changes.
@@ -67,6 +73,20 @@ Keep the short end visible.
 ~~~
 
 The final sound cue belongs only if a meaningful click occurs. When a speaker changes off camera, make the identity clear where needed. Represent relevant sounds accurately. Keep decorative effects out of the way of essential speech.
+
+### A caption that overruns the frame
+
+We measured the second cue above in Chromium using Canvas text measurement with bold 20 px Arial. On a 360 px canvas, reserving 24 px on each side leaves 312 px for type.
+
+|Caption line|Measured width|
+|---|---:|
+|Pull the striped cord under the loop.|343 px|
+|Pull the striped cord|193 px|
+|under the loop.|144 px|
+
+The single line exceeded the available width by about 31 px. Breaking after “cord” keeps the object together and leaves space on both sides. Keep both lines inside the original three-second cue. This measures one font configuration for text you burn into a video. Selectable captions can wrap differently in YouTube’s player.
+
+[Download the four-cue SRT example](/resources/cord.srt) and replace the times with those of your own demonstration.
 
 ## Add and review the track in Studio
 

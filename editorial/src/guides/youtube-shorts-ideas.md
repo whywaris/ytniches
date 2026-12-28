@@ -25,6 +25,12 @@ Show the difference between a wet and dry brush on one stroke. Compare a level h
 
 Build a tiny tower from one sheet of paper. Show the sheet intact before cutting and end with a ruler in frame. If the process needs more room, eligible square or vertical Shorts can run up to three minutes. Use only the time the proof needs.
 
+### One prop, three Shorts
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-shorts-ideas.svg" alt="Fold a card → Test its strength → Change the fold"><ol><li>Fold a card</li><li>Test its strength</li><li>Change the fold</li></ol></div>
+
+Write two [opening hooks](/blog/youtube-shorts-hooks/) for the same collapse. Keep the clearer opening and change the load for a [second episode](/blog/youtube-shorts-series-ideas/) that works without the first.
+
 ## Six Shorts for people who like to make things
 
 |Idea|Opening shot|Payoff|

@@ -25,6 +25,12 @@ For a bookbinding clip, start with a notebook snapping shut. Say “This fold is
 
 Show the opening without the ending. Ask what the viewer expects to see. If they expect a new notebook recommendation instead of a folding demonstration, move the hinge closer to the lens.
 
+### Check the opening promise
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-shorts-hooks.svg" alt="Show the spill → Adjust the lip → Pour again"><ol><li>Show the spill</li><li>Adjust the lip</li><li>Pour again</li></ol></div>
+
+Put the failed and successful pours in the same position on your [shot board](/blog/youtube-shorts-storyboard/). If the second pour leads back to the first, test the [loop seam](/blog/youtube-shorts-loop-tutorial/) with sound on.
+
 ## Eighteen hook examples by purpose
 
 ### Ask the viewer to predict an outcome

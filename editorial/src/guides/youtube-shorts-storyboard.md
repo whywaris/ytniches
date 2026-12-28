@@ -22,6 +22,12 @@ This method fits a paper airplane demonstration, a screen recording or a compari
 
 If the opening is a successful result, use the next box to show the starting problem. A puzzle can begin with two options and end with the explanation. The important part is knowing what each picture contributes.
 
+### Plan for the smallest detail
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-shorts-storyboard.svg" alt="Wide setup → Tight insert → Wide result"><ol><li>Wide setup</li><li>Tight insert</li><li>Wide result</li></ol></div>
+
+Record the [close-up of the hands](/blog/hands-only-youtube-videos/) before clearing the table. Mark the space reserved for [captions](/blog/youtube-shorts-caption-tips/) on the insert frame so the viewer can still see the tool tip.
+
 ## Example one — a 24-second paper airplane
 
 A six-shot storyboard lets you check whether a Short has a beginning, a change and a result before filming. Try this 24-second paper airplane example.

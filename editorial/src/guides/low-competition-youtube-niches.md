@@ -26,6 +26,12 @@ Low competition is specific to a query, audience, language and time. The ten ide
 
 A rejection is useful. It frees time for the next candidate and gives you a source you could point a viewer toward.
 
+### A small opening in search
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/low-competition-youtube-niches.svg" alt="Search a repair → Note skipped steps → Film the gap"><ol><li>Search a repair</li><li>Note skipped steps</li><li>Film the gap</li></ol></div>
+
+When three clips skip removal of the same fastener, [compare similar channels](/blog/how-to-find-similar-youtube-channels/) for a clearer angle. Run a [saturation check](/blog/youtube-niche-saturation/) on the exact fastener name before filming.
+
 ## Search for the solution under a different name
 
 Low competition is useful only if somebody wants the missing answer. A search with few matches might reflect unusual wording.

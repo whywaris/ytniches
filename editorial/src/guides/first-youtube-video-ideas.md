@@ -31,6 +31,12 @@ Choose an idea you can finish with the tools you have. Leave complicated collabo
 
 The opening should show a condition you can reproduce. If you have never recorded a melody, the music idea may be an ambitious first upload. Pick the row where you can demonstrate both the starting problem and the result without borrowing footage.
 
+### Teach one small correction
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/first-youtube-video-ideas.svg" alt="Tilted photo → Show the grid → Retake the shot"><ol><li>Tilted photo</li><li>Show the grid</li><li>Retake the shot</li></ol></div>
+
+Pick a [beginner niche](/blog/youtube-niches-for-beginners/) where you can reproduce the error on demand. Save both frames for a [thumbnail comparison](/blog/faceless-youtube-thumbnails/) before you delete the failed take.
+
 ## Compare your strongest options
 
 Your first video can introduce the channel by solving a small problem from beginning to end. Choose a result you can show in the opening shot.

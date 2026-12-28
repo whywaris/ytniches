@@ -25,6 +25,12 @@ First confirm you're in the workspace where the skill was shared. Open Plugins i
 
 “YouTube automation skill” describes a type of workflow. These steps don't assume that a particular official YouTube plugin exists. The example is an original editorial procedure you can inspect before using.
 
+### A reusable skill check
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/install-youtube-automation-skill-chatgpt.svg" alt="Save a sample → Change one fact → Compare drafts"><ol><li>Save a sample</li><li>Change one fact</li><li>Compare drafts</li></ol></div>
+
+Change only the filming location from a desk to a public park. Check whether the new brief still assumes a wall socket, a quiet room or a second monitor.
+
 ## Option 1 — install a skill someone shared
 
 From the Skills page, locate the shared entry and confirm the author and intended task. Two people can give different skills similar names. Ask what input the skill expects and whether it includes scripts, external actions or example files.

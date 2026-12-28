@@ -21,6 +21,12 @@ You have two practical routes. Use YouTube’s built-in editor for a short selec
 
 The two durations answer different questions. [YouTube's editing tool](https://support.google.com/youtube/answer/12836917?hl=en) has a selection limit. [General Shorts classification](https://support.google.com/youtube/answer/15424877?hl=en) covers qualifying uploads separately. Do not plan a two-minute segment around a tool that lets you select sixty seconds.
 
+### Where to cut a long lesson
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/how-to-turn-long-videos-into-shorts.svg" alt="Locate the result → Recover context → Trim the setup"><ol><li>Locate the result</li><li>Recover context</li><li>Trim the setup</li></ol></div>
+
+Use a [format comparison](/blog/youtube-shorts-vs-long-form/) to decide whether the safety or setup explanation fits. If it does, write a [fresh opening](/blog/youtube-shorts-hooks/) that names the object before the extracted action starts.
+
 ## Find a complete moment inside the lesson
 
 If your original upload has captions, [search the transcript on TubeCrew](https://tubecrew.net/youtube-transcript/) for the phrase you say when the result appears. Jump back a few seconds and watch the footage. Mark the first frame that makes the problem clear, even if it comes before the spoken explanation.

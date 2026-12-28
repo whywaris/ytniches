@@ -29,6 +29,12 @@ Look at traffic sources. A newsletter mention might explain the jump. Compare th
 
 If the unusual upload compared two methods directly, repeat that structure on another familiar task. Choose the observation window before publishing and record the result even if it disappoints.
 
+### An unusually popular lesson
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-outlier-videos.svg" alt="Typical 300 → Candidate 1,500 → Ratio 5×"><ol><li>Typical 300</li><li>Candidate 1,500</li><li>Ratio 5×</li></ol></div>
+
+Check [similar channels](/blog/how-to-find-similar-youtube-channels/) for the same jump. If it appears across several creators in one week, [inspect the seasonal trend](/blog/how-to-use-google-trends-for-youtube/) before repeating the title.
+
 ## Build a sheet that can catch its own mistakes
 
 Put titles in column A and first-week views in column B. Use rows 2–6 for the five historical videos. Put the candidate in row 7. In C7 use the formula below.

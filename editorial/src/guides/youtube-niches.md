@@ -15,6 +15,12 @@ A niche combines an audience with a recurring interest or problem. The way you d
 
 Consider [3Blue1Brown](https://www.3blue1brown.com/about). The channel covers undergraduate math, puzzles and other problems through visual explanations. A viewer can move from one branch of math to another and still recognize the experience they came for. You can borrow that principle without learning animation. A paper sketch on a desk can explain every episode of a channel about how buildings fit together.
 
+### One shelf, three episodes
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-niches.svg" alt="Glare on mugs → Move the lamp → Test a glass jar"><ol><li>Glare on mugs</li><li>Move the lamp</li><li>Test a glass jar</li></ol></div>
+
+Photograph one glossy object twice before buying equipment. If a change in lighting is easy to see, film the same fix on a transparent object and explain why it behaves differently.
+
 ## 100 YouTube niche ideas with a first episode for each
 
 These are editorial starting points. The numbers help you keep track of your shortlist. They carry no ranking or search-volume claim. Each row pairs a repeatable subject with a specific opening episode.
@@ -191,6 +197,20 @@ Write the problem three ways. For the mug example, try “photograph white potte
 Watch the relevant section in several results. Does the presenter show where the card goes? Can you see the difference at phone size? Does the demonstration use equipment your viewer owns? Write down the missing shot and its purpose. If the existing answer works beautifully, look for a different obstacle instead of repeating the lesson with a bigger number in the title.
 
 The [Trends area in YouTube Studio](https://support.google.com/youtube/answer/11962757?hl=en) can surface audience searches and gaps in Shorts results. Availability varies by country, language and device. A missing card tells you very little about actual demand. For seasonal subjects, compare several years in Google Trends with YouTube Search selected. Its [relative interest scale](https://support.google.com/trends/answer/4365533?hl=en) can help with timing but cannot supply monthly view counts.
+
+### What a US keyword export actually measured
+
+We checked 3,017 distinct keyword phrases in a December 2026 US Semrush export for “YouTube niches.” We lowercased each phrase, counted whole words and counted a matching row once per group. The groups overlap.
+
+|Words in a query|Matching phrases|
+|---|---:|
+|RPM or CPM|2,935|
+|2025 or 2026|1,050|
+|Niche or niches|768|
+
+Almost 97% of this particular list mentioned an advertising metric. That tells us more about the export’s topic filter than about what people want to watch. The counts measure phrases, not searches or viewers. A pottery creator using this list alone could easily overlook “how to photograph a shiny bowl.”
+
+Repeat the check on a list seeded with a viewer’s task. Keep only phrases you could answer with a visible demonstration. Compare the shortlist in the [interactive scoring worksheet](/blog/youtube-niche-analyzer-free/#score). That worksheet gives extra weight to filming access, so its ten-point scale differs from the eight-point exercise above.
 
 ## Plan three videos before naming the channel
 

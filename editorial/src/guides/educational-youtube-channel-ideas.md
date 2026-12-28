@@ -28,6 +28,12 @@ Start with a project you can complete twice. The first attempt helps you notice 
 
 If two ideas appeal equally, choose the one with the clearest independent check. A viewer can enjoy your explanation while still being unable to perform the task. A small test tells you which step needs more attention.
 
+### A lesson with a prediction
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/educational-youtube-channel-ideas.svg" alt="Flat paper → Fold ridges → Add coins"><ol><li>Flat paper</li><li>Fold ridges</li><li>Add coins</li></ol></div>
+
+Use a [first episode](/blog/first-youtube-video-ideas/) to ask how many coins the sheet can hold. In the [follow-up lesson](/blog/how-to-plan-a-youtube-series/), change only the number of folds and repeat with the same coins.
+
 ## A three-lesson mapmaking channel
 
 A teaching channel becomes easier to plan when you define what a learner should be able to produce. A finished map is a more useful target than “understand design.”

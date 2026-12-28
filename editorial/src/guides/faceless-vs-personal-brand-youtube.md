@@ -17,6 +17,12 @@ A named illustrator might narrate every lesson while showing only a sketchbook. 
 
 [3Blue1Brown’s description of its work](https://www.3blue1brown.com/about) offers a useful example. The channel identifies Grant Sanderson as its author and describes a consistent approach to visual math. A recognizable author and an explanation built around animated objects can coexist. That distinction matters if you want credit for your expertise but prefer to keep your home and appearance private.
 
+### Where does the viewer look?
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/faceless-vs-personal-brand-youtube.svg" alt="Introduce a knot → Show the crossing → Test the pull"><ol><li>Introduce a knot</li><li>Show the crossing</li><li>Test the pull</li></ol></div>
+
+Record the same knot with a face introduction and with a close-up opening. Ask a beginner to pause at the first moment they know which end goes underneath. Keep the version that makes that moment easier to find.
+
 ## Compare the three formats
 
 |Decision|Faceless|On camera|Hybrid|

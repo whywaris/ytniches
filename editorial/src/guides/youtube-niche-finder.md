@@ -27,6 +27,12 @@ Here is an illustrative inventory for Noor, a board game enthusiast who has just
 
 Noor has a subject, several possible audiences and visible evidence. She also has a constraint. She can use her table on Sunday mornings, but she rarely has a group available for a filmed playthrough.
 
+### A channel in a game box
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-niche-finder.svg" alt="Loose pieces → Tilt the box → Check the tray"><ol><li>Loose pieces</li><li>Tilt the box</li><li>Check the tray</li></ol></div>
+
+Film a closed box standing upright. Open it without rearranging anything. The displaced pieces give your organizer tutorial a concrete starting problem.
+
 ## Turn the inventory into three channel promises
 
 Fill in this sentence in three different ways. “I help ___ do ___ using ___.” Change the viewer first. A different viewer can make the same object worth filming for a completely different reason.

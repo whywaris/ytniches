@@ -25,6 +25,12 @@ Publish two related lessons in a named playlist. End the first by showing the un
 
 Consider separate channels if each subject needs a different introduction, viewer skill level and publishing schedule. Keep a small experimental series together until you have enough work to maintain two useful libraries.
 
+### Do two topics belong together?
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/multiple-niches-on-one-youtube-channel.svg" alt="Camera setup → Shoot a recipe → Edit the clip"><ol><li>Camera setup</li><li>Shoot a recipe</li><li>Edit the clip</li></ol></div>
+
+Map cooking and filming into [content pillars](/blog/youtube-content-pillars/) for food creators. If the cooking lessons attract people who never film, try [separate playlists](/blog/youtube-playlist-strategy/) before promising a combined weekly series.
+
 ## Four ways two topics can fit together
 
 ### One project with several skills

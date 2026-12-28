@@ -25,6 +25,12 @@ Write a description that names the work and its audience. “I test ways to digi
 
 Watch on another screen. Check the finest lines before and after compression, listen for room noise and inspect the edges of every cut for personal details. Keep the original scans and project files for future comparisons.
 
+### Test the recording corner
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/faceless-youtube-channel-setup.svg" alt="Place the stand → Mark the edges → Check shadows"><ol><li>Place the stand</li><li>Mark the edges</li><li>Check shadows</li></ol></div>
+
+Rehearse a [hands-only task](/blog/hands-only-youtube-videos/) at the actual filming hour. Save a photo of the stand position with your [batch filming plan](/blog/batch-filming-youtube-videos/) so the second shoot matches the first.
+
 ## Decide what you will keep private
 
 Write a boundary list before you open the camera. Decide whether to use a real name, a studio name or a public pseudonym. Decide whether to record your own voice. A recognizable voice or an account linked from a profile can connect a brand to a person even when a face never appears.

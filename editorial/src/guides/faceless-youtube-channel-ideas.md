@@ -25,6 +25,12 @@ A map series can begin with two paths across a park. Follow with a path that loo
 
 Remove the background music and stock imagery from your outline. What remains? If the answer is a list copied from another site, replace it with a demonstration or an original comparison. Permission to use material and eligibility under YouTube’s reused content policy are separate questions.
 
+### Build a series from one object
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/faceless-youtube-channel-ideas.svg" alt="Paper sheet → Fold a box → Fit the lid"><ol><li>Paper sheet</li><li>Fold a box</li><li>Fit the lid</li></ol></div>
+
+Use a [silent demonstration](/blog/youtube-videos-without-talking/) for the first fold. Draft the next [faceless script](/blog/faceless-youtube-script-template/) around a lid that jams so viewers can see why the second measurement matters.
+
 ## Six channels you can film from above
 
 |Channel|First episode|Second episode|

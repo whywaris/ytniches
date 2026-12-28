@@ -29,6 +29,12 @@ For the sample session, prepare a paper pocket, a standing place card and a mini
 
 If your third project requires a different room, a different lens and a completely new light source, move it to another day. A batch earns its place when the setup is truly shared.
 
+### A reset between takes
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/batch-filming-youtube-videos.svg" alt="Save a still → Reset the desk → Compare angles"><ol><li>Save a still</li><li>Reset the desk</li><li>Compare angles</li></ol></div>
+
+Add the reference still to your [production brief](/blog/youtube-video-brief-template/). Reserve ten minutes in the [filming calendar](/blog/faceless-youtube-content-calendar/) to check the first clip from each setup before you pack away the light.
+
 ## Make a shot matrix
 
 |Setup|P01 Pocket|P02 Place card|P03 Notebook|

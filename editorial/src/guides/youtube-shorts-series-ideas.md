@@ -25,6 +25,12 @@ Lead with the object and outcome. “Three ways to photograph a reflective teapo
 
 Play episodes three, one and two in that order. Replace phrases like “as before” with a quick demonstration. Collect the clips in a playlist for viewers who want the whole set.
 
+### Make episode four stand alone
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-shorts-series-ideas.svg" alt="Name the test → Show one change → Reveal the score"><ol><li>Name the test</li><li>Show one change</li><li>Reveal the score</li></ol></div>
+
+Choose a prop from the [Shorts idea list](/blog/youtube-shorts-ideas/). Use the [playlist description](/blog/youtube-playlist-strategy/) for the cumulative score so a first-time viewer can understand this round immediately.
+
 ## Eight repeatable formats
 
 |Series rule|First example|Second example|

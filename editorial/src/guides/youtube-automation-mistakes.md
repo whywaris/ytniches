@@ -25,6 +25,12 @@ A summary can lose a condition such as “for this account type” or “on desk
 
 A prompt that asks for a dramatic result every time can turn a failed experiment into an imaginary success. Run it on notes that say “the difference was too small to see.” The correct draft should preserve that uncertainty or request another test. Keep that case in your regression checklist.
 
+### A stale approval test
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-automation-mistakes.svg" alt="Approve cut A → Replace with B → Require review"><ol><li>Approve cut A</li><li>Replace with B</li><li>Require review</li></ol></div>
+
+In the [n8n workflow](/blog/youtube-automation-n8n/), compare the version on the approval record with the current export. Add that mismatch to your [software evaluation](/blog/youtube-automation-software/) before trusting a scheduling tool.
+
 ## Mistakes in production
 
 ### 4. Repeating a script with different nouns

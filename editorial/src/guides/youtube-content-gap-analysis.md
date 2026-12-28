@@ -36,6 +36,12 @@ Review chapters, descriptions and follow-up videos. If the answer is present but
 
 Give a viewer the same parts and play the new sequence once. If they rotate the piece incorrectly, add a colored mark to the near side and repeat the shot.
 
+### The missing close-up
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-content-gap-analysis.svg" alt="Clasp closed → Expose the hinge → Repeat slowly"><ol><li>Clasp closed</li><li>Expose the hinge</li><li>Repeat slowly</li></ol></div>
+
+Find the exact point of confusion in [viewer questions](/blog/youtube-video-ideas-from-comments/). For the [hands-only shot](/blog/hands-only-youtube-videos/), rotate the clasp until the spring stays visible under your thumb.
+
 ## Conduct a timestamp audit
 
 Select a single action and a clear starting state. In the necklace example, the viewer has two lengths of cord and a clasp lying open. The desired end state is a clasp that closes with both sides facing the right direction.

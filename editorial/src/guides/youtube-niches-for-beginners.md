@@ -30,6 +30,12 @@ Read down the middle column first. The outcome you can already picture is usuall
 
 For a noisy home, prioritize a visual change you can caption afterward. Sound guessing needs quiet but very little space. A neighborhood design channel gets you out of the house, although filming conditions and permission can vary. Check signs and avoid recording identifiable people without a reason.
 
+### A first shoot at home
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-niches-for-beginners.svg" alt="Phone on books → Film a repair → Replay silently"><ol><li>Phone on books</li><li>Film a repair</li><li>Replay silently</li></ol></div>
+
+Pick a [first video idea](/blog/first-youtube-video-ideas/) with a visible finish, such as reattaching a loose drawer knob. Use a [hands-only setup](/blog/hands-only-youtube-videos/) and check whether the screw head stays in frame.
+
 ## A rehearsal in three rooms
 
 A phone works best when a small change fills the frame. Pick a topic whose result stays legible on a screen held at arm’s length.

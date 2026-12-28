@@ -19,6 +19,12 @@ Take a channel teaching printable projects. A creator can design and assemble a 
 
 Compare this with a channel filming walking routes. Scheduling and transcription are still easy to delegate. If a junction changes, someone has to visit again. An inexpensive voiceover cannot replace a missing view of the turn.
 
+### Can another editor repeat it?
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/choose-youtube-automation-niche.svg" alt="Raw screen clip → Remove pauses → Check the result"><ol><li>Raw screen clip</li><li>Remove pauses</li><li>Check the result</li></ol></div>
+
+Give two editors the same one-minute recording. If both cut the pause where a file finishes saving, add a visible success message to the brief before estimating future editing time.
+
 ## Shortlist niches with different production constraints
 
 Start with three candidates. Keep the audience narrow enough to picture a real task. The point of this comparison is to expose the most expensive step before it becomes a weekly obligation.

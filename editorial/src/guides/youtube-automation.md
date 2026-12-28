@@ -23,6 +23,12 @@ The distinctions matter when a channel misses its schedule. Hiring a narrator wo
 
 A useful first exercise is to put the last five tasks you performed into these categories. Circle the step that regularly makes everything else wait. That is the place to investigate first.
 
+### Which task belongs to a rule?
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-automation.svg" alt="File arrives → Check the name → Review the story"><ol><li>File arrives</li><li>Check the name</li><li>Review the story</li></ol></div>
+
+A rule can catch a missing version number. Give the reviewer a separate question about whether the final shot actually proves the title.
+
 ## A complete example from one viewer question
 
 ### Step 1. Preserve the original problem

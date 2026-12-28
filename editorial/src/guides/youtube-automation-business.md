@@ -19,6 +19,12 @@ An offer to produce weekly compilations of beautiful furniture would take the te
 
 Before recruiting anyone, finish this sentence. “We can publish an episode only when we have ___.” For this team, the answer is an original plan, a working model, a verified dimension sheet and the right to share every external asset.
 
+### A revision budget in practice
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-automation-business.svg" alt="Quote one edit → Log changes → Revise the brief"><ol><li>Quote one edit</li><li>Log changes</li><li>Revise the brief</li></ol></div>
+
+Separate a requested change of style from a correction of a missed instruction. Only the second tells you whether the original checklist was followed.
+
 ## Divide responsibilities without sharing a password
 
 |Work|Responsible person|Evidence of completion|

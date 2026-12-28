@@ -29,6 +29,12 @@ Mark whether each lesson shows paper wetness, brush loading and a recovery from 
 
 Search directly for “fix watercolor hard edges.” If that search already answers the problem, your first sample missed specialist videos. Proceed only if you can show a meaningful difference, such as two drying stages side by side.
 
+### Separate crowding from overlap
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-niche-saturation.svg" alt="Ten results → Two exact fits → Review those two"><ol><li>Ten results</li><li>Two exact fits</li><li>Review those two</li></ol></div>
+
+For a narrow [low-competition search](/blog/low-competition-youtube-niches/), cross out every result that requires a different tool. Use [gap analysis](/blog/youtube-content-gap-analysis/) on the remaining pair to identify a step you can improve.
+
 ## Use a visible scoring rule
 
 Give each relevant result one point for each criterion it satisfies. A point requires an observable moment. Keep the timestamp beside your score.

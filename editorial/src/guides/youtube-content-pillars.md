@@ -25,6 +25,12 @@ Put microphone position and room reflections under capture. Put timing and expre
 
 Mark each published episode with its pillar and compare groups over a similar period. If one group has only a single unusual hit, collect more examples before restructuring the channel around it.
 
+### Build three jobs around one lens
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-content-pillars.svg" alt="Choose a lens → Clean the lens → Test the result"><ol><li>Choose a lens</li><li>Clean the lens</li><li>Test the result</li></ol></div>
+
+Use a [topic overlap check](/blog/multiple-niches-on-one-youtube-channel/) to see whether all three jobs serve the same photographer. Give each job its own [playlist path](/blog/youtube-playlist-strategy/) once you have enough lessons.
+
 ## Turn the questions into a 12-video matrix
 
 Use a row for each recurring viewer job. Across the columns, choose four ways to help. A first lesson gets someone started. A comparison explains a choice. A repair addresses a failed attempt. A project combines the skill into a finished result.

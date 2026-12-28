@@ -33,6 +33,12 @@ Let the Short deliver the basic placement and the resulting portrait. Open the l
 
 Compare a Short with your other Shorts and a tutorial with similar tutorials. Examine the relevant viewing behavior for each format. Raw views across formats do not tell you which lesson helped someone reproduce the portrait.
 
+### Which cut teaches the task?
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-shorts-vs-long-form.svg" alt="Show the effect → Explain setup → Check exceptions"><ol><li>Show the effect</li><li>Explain setup</li><li>Check exceptions</li></ol></div>
+
+A quick reflection change can become a [standalone Short](/blog/how-to-turn-long-videos-into-shorts/). Put the exceptions in a [longer lesson sequence](/blog/how-to-plan-a-youtube-series/) for viewers whose windows face a different direction.
+
 ## Write two outlines for the same subject
 
 ### A 25-second Short
@@ -49,7 +55,7 @@ Give each decision a clear checkpoint. A person with no glasses may only need th
 
 ## Check the platform rules before filming
 
-[YouTube’s three-minute Shorts guidance](https://support.google.com/youtube/answer/15424877?hl=en) describes how qualifying square or vertical uploads are categorized. For standard channels, YouTube classifies square or vertical videos up to three minutes long as Shorts if you uploaded them on or after October 15, 2024. Official Artist Channels follow a separate timeline. If you want a regular horizontal lesson, plan its aspect ratio from the start.
+[YouTube’s three-minute Shorts guidance](https://support.google.com/youtube/answer/15424877?hl=en) describes how qualifying square or vertical uploads are categorized. For standard channels, YouTube classifies square or vertical videos up to three minutes long as Shorts if you uploaded them on or after October 15, 2024. For Official Artist Channels, the corresponding upload date is December 8, 2025. If you want a regular horizontal lesson, plan its aspect ratio from the start.
 
 A wider frame can have practical advantages. In the portrait lesson, a side-by-side comparison plus a view of the light source may become illegible in a narrow crop. For the short clip, put the two results one after the other or stack the relevant details. For the long lesson, leave room to show the entire setup.
 

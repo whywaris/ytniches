@@ -25,6 +25,12 @@ Order the beginner path by prerequisites. Start the troubleshooting list with a 
 
 Open each public playlist while signed out. Confirm that the first lesson plays, no private draft interrupts the sequence and the final video offers a logical next task. Repeat the check after replacing an older lesson.
 
+### A repair playlist in three stops
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-playlist-strategy.svg" alt="Spot the pucker → Adjust tension → Check the seam"><ol><li>Spot the pucker</li><li>Adjust tension</li><li>Check the seam</li></ol></div>
+
+Turn the three steps into a [short lesson series](/blog/how-to-plan-a-youtube-series/). Use [comment questions](/blog/youtube-video-ideas-from-comments/) to identify the most common point of entry and link directly to that lesson.
+
 ## Audit the library before creating new lists
 
 Make one row per public video. Record the main question, required starting skill, result and best next step. Keep the original upload date and note whether the method still works. A new title cannot rescue an outdated instruction.

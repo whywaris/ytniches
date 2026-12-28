@@ -17,6 +17,12 @@ For this exercise the actions are limited. Group questions, select an available 
 
 [OpenAI’s overview of agentic tools](https://help.openai.com/en/articles/11752874-chatgpt-agent) describes available capabilities and account differences. You can run the editorial part of this exercise in a text conversation without connecting an external service.
 
+### Test an agent with a blank
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-automation-agent.svg" alt="Remove a source → Run the brief → Flag the claim"><ol><li>Remove a source</li><li>Run the brief</li><li>Flag the claim</li></ol></div>
+
+Delete the source for a software price from a copy of your notes. If the agent fills in a price, change its instructions to return an unanswered question and rerun the same input.
+
 ## Prepare a tiny dataset with a known answer
 
 Create a note named Pouch 07. Copy the two tables into it. The IDs are there so you can trace every recommendation without preserving anyone's real username. All examples are fictional.

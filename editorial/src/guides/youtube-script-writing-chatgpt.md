@@ -25,6 +25,12 @@ Remove personal addresses and names before sharing material. Use an original pra
 
 [OpenAI's prompt engineering guidance](https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt) recommends specific instructions and iterative refinement. A small packet with stable IDs gives you a way to tell whether a revision improved the factual content.
 
+### Check a claim about a scan
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-script-writing-chatgpt.svg" alt="Read the draft → Inspect the crop → Limit the claim"><ol><li>Read the draft</li><li>Inspect the crop</li><li>Limit the claim</li></ol></div>
+
+In your [script outline](/blog/faceless-youtube-script-template/), replace “higher resolution” with what you can actually see, such as clearer lettering. Save the same crop in the [editor brief](/blog/youtube-video-brief-template/) so the comparison survives the edit.
+
 ## Prompt one — separate observations from conclusions
 
 > Read notes N1 through N5. Build a table with three columns for observation, possible interpretation and what remains unknown. Cite an ID for each observation. Do not use outside knowledge to fill gaps. If multiple things changed together, list them.

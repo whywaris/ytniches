@@ -11,6 +11,8 @@ Use the template below before recording the voiceover. Empty fields can reveal m
 
 ## Copy the one-page brief
 
+[Download the editable video brief](/resources/video-brief.csv) and fill in the third column before sharing the sheet.
+
 |Field|Fill in before handoff|
 |---|---|
 |Episode and version|Stable ID, working title and date of this brief|
@@ -27,6 +29,12 @@ Use the template below before recording the voiceover. Empty fields can reveal m
 |Release|Person authorized to publish and current visibility instruction|
 
 Keep the main page short. Put lengthy licensing records, raw transcripts and technical specifications in separate clearly named files. The editor should be able to see the purpose of the episode without scrolling through a contract or a research archive.
+
+### A brief an editor can verify
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-video-brief-template.svg" alt="Name the shot → Set a pass rule → Review the cut"><ol><li>Name the shot</li><li>Set a pass rule</li><li>Review the cut</li></ol></div>
+
+Attach one [storyboard frame](/blog/youtube-shorts-storyboard/) that shows how large the label should appear. Record the exact export version in your [review workflow](/blog/youtube-automation-n8n/) before requesting a change.
 
 ## Write the assignment in terms of a viewer
 

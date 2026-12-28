@@ -25,6 +25,12 @@ Read the lines over a rough cut. Leave enough silence for someone to inspect the
 
 Copy this sequence into your next script. Problem in frame → reason for the change → one action → time to inspect → decision. Remove any sentence that merely announces a visible click.
 
+### Make the narrator earn a line
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/faceless-youtube-script-template.svg" alt="Show the error → Name the cause → Prove the fix"><ol><li>Show the error</li><li>Name the cause</li><li>Prove the fix</li></ol></div>
+
+Use the [script review exercise](/blog/youtube-script-writing-chatgpt/) to mark claims the footage cannot establish. Give the editor a [shot brief](/blog/youtube-video-brief-template/) for the one missing comparison.
+
 ## Copy this two-column script template
 
 Use the left column for spoken words and the right for visible evidence. Replace each bracket with an actual object, action or file. Leave an empty space where the picture needs silence. If a claim has no matching shot, mark it missing before you pay for a voice recording.

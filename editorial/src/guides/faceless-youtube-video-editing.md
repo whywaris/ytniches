@@ -25,6 +25,12 @@ Assign one color to the top of the subject and follow that mark through the diag
 
 Keep a record of the source and permitted use for each external asset. Check attribution requirements on the selected music track. Lower the volume under explanations and listen again through a small speaker.
 
+### Replace a decorative cut
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/faceless-youtube-video-editing.svg" alt="Vague claim → Insert a replay → Compare frames"><ol><li>Vague claim</li><li>Insert a replay</li><li>Compare frames</li></ol></div>
+
+Return to the [script template](/blog/faceless-youtube-script-template/) and underline the exact verb. If the narrator says “rotate,” a [hands-only pickup](/blog/hands-only-youtube-videos/) of that turn carries more information than another shot of the desk.
+
 ## Build a paper edit from evidence
 
 Write each factual point on a separate line. Beside it, write the actual file or diagram that will support the sentence. Use three labels when sorting footage.

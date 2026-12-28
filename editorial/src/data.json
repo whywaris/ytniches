@@ -12,14 +12,16 @@
       "/blog/youtube-niche-finder/"
     ],
     "cover": "/covers/youtube-niches.webp",
-    "alt": "Magnifying glass over a video player surrounded by topic cards"
+    "alt": "Magnifying glass over a video player surrounded by topic cards",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/most-profitable-youtube-niches/",
     "title": "Most Profitable YouTube Niches? Compare These 8 First",
     "cat": "YouTube Niches",
     "desc": "Compare eight YouTube niches by earning options, workload and production costs. See how RPM differs from CPM and run a realistic two-channel example.",
-    "time": 8,
+    "time": 9,
     "query": "most profitable YouTube niches",
     "related": [
       "/blog/faceless-vs-personal-brand-youtube/",
@@ -27,14 +29,16 @@
       "/blog/youtube-niche-finder/"
     ],
     "cover": "/covers/most-profitable-youtube-niches.webp",
-    "alt": "Balance scale comparing coins with video equipment"
+    "alt": "Balance scale comparing coins with video equipment",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/faceless-vs-personal-brand-youtube/",
     "title": "Faceless vs Personal Brand YouTube Channels: Which Fits You?",
     "cat": "Faceless YouTube",
     "desc": "Compare faceless, on-camera and hybrid YouTube channels with a sample script, privacy checklist, production estimates and a three-video test.",
-    "time": 8,
+    "time": 9,
     "query": "faceless vs personal brand YouTube",
     "related": [
       "/blog/most-profitable-youtube-niches/",
@@ -43,14 +47,16 @@
     ],
     "cover": "/covers/faceless-vs-personal-brand-youtube.webp",
     "alt": "Ghost in headphones beside an on-camera host",
-    "seoTitle": "Faceless vs Personal Brand YouTube Channels"
+    "seoTitle": "Faceless vs Personal Brand YouTube Channels",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-niche-analyzer-free/",
     "title": "Free YouTube Niche Analyzer: 7 Tools and a Scoring Sheet",
     "cat": "Niche Research",
     "desc": "Use seven free research tools to compare YouTube niches, check real competition and score three channel ideas with a worked example and reusable worksheet.",
-    "time": 7,
+    "time": 8,
     "query": "youtube niche analyzer free",
     "related": [
       "/blog/how-to-use-google-trends-for-youtube/",
@@ -59,7 +65,9 @@
     ],
     "cover": "/covers/youtube-niche-analyzer-free.webp",
     "alt": "Magnifier inspecting an upward trend on a dashboard",
-    "seoTitle": "Free YouTube Niche Analyzer and Scoring Sheet"
+    "seoTitle": "Free YouTube Niche Analyzer and Scoring Sheet",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-niche-finder/",
@@ -75,14 +83,16 @@
     ],
     "cover": "/covers/youtube-niche-finder.webp",
     "alt": "Compass with a play needle beside a marked map",
-    "seoTitle": "YouTube Niche Finder in 3 Pilot Videos"
+    "seoTitle": "YouTube Niche Finder in 3 Pilot Videos",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/choose-youtube-automation-niche/",
     "title": "How to Choose a Profitable Niche for YouTube Automation",
     "cat": "YouTube Niches",
     "desc": "Compare three channel models, budget for revisions and test whether a YouTube automation niche can cover its production costs without losing originality.",
-    "time": 7,
+    "time": 8,
     "query": "how to choose a profitable niche for youtube automation",
     "related": [
       "/blog/most-profitable-youtube-niches/",
@@ -91,14 +101,16 @@
     ],
     "cover": "/covers/choose-youtube-automation-niche.webp",
     "alt": "Robot comparing niche ideas with a magnifying glass",
-    "seoTitle": "Choosing a Profitable YouTube Automation Niche"
+    "seoTitle": "Choosing a Profitable YouTube Automation Niche",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-automation-course/",
     "title": "Free YouTube Automation Course: Build Your First Workflow",
     "cat": "YouTube Automation",
     "desc": "Complete seven practical lessons using a sample channel, a production board, a test script and a private rehearsal. Includes a final assessment and answer key.",
-    "time": 7,
+    "time": 8,
     "query": "youtube automation course",
     "related": [
       "/blog/youtube-automation-software/",
@@ -107,14 +119,16 @@
     ],
     "cover": "/covers/youtube-automation-course.webp",
     "alt": "Graduation cap on a video player beside course books",
-    "seoTitle": "Free YouTube Automation Course for Beginners"
+    "seoTitle": "Free YouTube Automation Course for Beginners",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-automation-software/",
     "title": "YouTube Automation Software: Which Tools Are Worth Adding?",
     "cat": "YouTube Automation",
     "desc": "Compare YouTube Studio, OBS, Audacity, ChatGPT Projects, n8n and the YouTube API. Choose software by testing one real production bottleneck at a time.",
-    "time": 7,
+    "time": 8,
     "query": "youtube automation software",
     "related": [
       "/blog/install-youtube-automation-skill-chatgpt/",
@@ -123,14 +137,16 @@
     ],
     "cover": "/covers/youtube-automation-software.webp",
     "alt": "Laptop screen with a gear and workflow controls",
-    "seoTitle": "YouTube Automation Software by Production Task"
+    "seoTitle": "YouTube Automation Software by Production Task",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-automation/",
     "title": "What Is YouTube Automation? A Practical Beginner’s Guide",
     "cat": "YouTube Automation",
     "desc": "Learn what YouTube automation means, how a channel produces one original episode and which decisions need a human check before a video goes public.",
-    "time": 7,
+    "time": 8,
     "query": "YouTube automation",
     "related": [
       "/blog/youtube-automation-software/",
@@ -139,14 +155,16 @@
     ],
     "cover": "/covers/youtube-automation.webp",
     "alt": "Red play button between two turning gears",
-    "seoTitle": "What Is YouTube Automation? A Beginner’s Guide"
+    "seoTitle": "What Is YouTube Automation? A Beginner’s Guide",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-automation-agent/",
     "title": "Build a YouTube Automation Agent That Drafts Video Briefs",
     "cat": "YouTube Automation",
     "desc": "Build a draft-only YouTube automation agent with a sample dataset, prompt, expected output and failure tests. Start without giving it access to your channel.",
-    "time": 7,
+    "time": 8,
     "query": "youtube automation agent",
     "related": [
       "/blog/install-youtube-automation-skill-chatgpt/",
@@ -155,14 +173,16 @@
     ],
     "cover": "/covers/youtube-automation-agent.webp",
     "alt": "Headset robot checking production tasks",
-    "seoTitle": "Build a YouTube Automation Agent for Video Briefs"
+    "seoTitle": "Build a YouTube Automation Agent for Video Briefs",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/install-youtube-automation-skill-chatgpt/",
     "title": "How to Install a YouTube Automation Skill in ChatGPT",
     "cat": "YouTube Automation",
     "desc": "Install a shared ChatGPT skill or create a YouTube brief writer from scratch. Includes a copyable instruction set, test cases and a Projects fallback.",
-    "time": 7,
+    "time": 8,
     "query": "how to install youtube automation skill to ChatGPT",
     "related": [
       "/blog/youtube-automation-agent/",
@@ -171,14 +191,16 @@
     ],
     "cover": "/covers/install-youtube-automation-skill-chatgpt.webp",
     "alt": "Robot fitting a puzzle piece into a chat bubble",
-    "seoTitle": "Install a YouTube Automation Skill in ChatGPT"
+    "seoTitle": "Install a YouTube Automation Skill in ChatGPT",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-automation-business/",
     "title": "Running a YouTube Automation Business: A Team Playbook",
     "cat": "YouTube Automation",
     "desc": "Organize a small YouTube production business with role assignments, sample briefs, cost controls, revision rules and a release process that protects the channel.",
-    "time": 7,
+    "time": 8,
     "query": "youtube automation business",
     "related": [
       "/blog/choose-youtube-automation-niche/",
@@ -187,14 +209,16 @@
     ],
     "cover": "/covers/youtube-automation-business.webp",
     "alt": "Blue briefcase packed with camera equipment",
-    "seoTitle": "How to Run a YouTube Automation Business"
+    "seoTitle": "How to Run a YouTube Automation Business",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-niches-for-beginners/",
     "title": "YouTube Niches for Beginners: 12 Ideas You Can Film With a Phone",
     "cat": "YouTube Niches",
     "desc": "Pick a beginner YouTube niche with twelve phone-friendly ideas, a room-by-room filming exercise and a realistic first-week schedule for a solo creator.",
-    "time": 7,
+    "time": 8,
     "query": "youtube niches for beginners",
     "related": [
       "/blog/youtube-niches/",
@@ -203,14 +227,16 @@
     ],
     "cover": "/covers/youtube-niches-for-beginners.webp",
     "alt": "Seedling growing from a smiling video camera",
-    "seoTitle": "12 YouTube Niches for Beginners With a Phone"
+    "seoTitle": "12 YouTube Niches for Beginners With a Phone",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/how-to-change-your-youtube-niche/",
     "title": "How to Change Your YouTube Niche Without Losing the Thread",
     "cat": "YouTube Niches",
     "desc": "Plan a YouTube niche change with a four-upload transition, sample channel update, archive decisions and a way to compare returning and new viewers.",
-    "time": 7,
+    "time": 8,
     "query": "how to change your youtube niche",
     "related": [
       "/blog/multiple-niches-on-one-youtube-channel/",
@@ -219,14 +245,16 @@
     ],
     "cover": "/covers/how-to-change-your-youtube-niche.webp",
     "alt": "Signpost pointing toward two video directions",
-    "seoTitle": "How to Change Your YouTube Niche"
+    "seoTitle": "How to Change Your YouTube Niche",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/multiple-niches-on-one-youtube-channel/",
     "title": "Can You Cover Multiple Niches on One YouTube Channel?",
     "cat": "YouTube Niches",
     "desc": "Decide whether two topics belong together with a viewer overlap test, sample playlists, a paired upload experiment and practical rules for splitting channels.",
-    "time": 7,
+    "time": 8,
     "query": "multiple niches on one youtube channel",
     "related": [
       "/blog/how-to-change-your-youtube-niche/",
@@ -234,14 +262,16 @@
       "/blog/youtube-niches/"
     ],
     "cover": "/covers/multiple-niches-on-one-youtube-channel.webp",
-    "alt": "Three topic cards feeding one channel screen"
+    "alt": "Three topic cards feeding one channel screen",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/how-to-narrow-down-a-youtube-niche/",
     "title": "How to Narrow Your YouTube Niche Without Running Out of Ideas",
     "cat": "YouTube Niches",
     "desc": "Narrow a broad YouTube topic into a clear channel promise, then check it against twelve episode ideas and learn which limits to remove when you get stuck.",
-    "time": 7,
+    "time": 8,
     "query": "how to narrow down a youtube niche",
     "related": [
       "/blog/youtube-niches-for-beginners/",
@@ -250,14 +280,16 @@
     ],
     "cover": "/covers/how-to-narrow-down-a-youtube-niche.webp",
     "alt": "Funnel sorting colorful ideas into one video",
-    "seoTitle": "How to Narrow Your YouTube Niche"
+    "seoTitle": "How to Narrow Your YouTube Niche",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/low-competition-youtube-niches/",
     "title": "Low-Competition YouTube Niches: How to Test 10 Ideas",
     "cat": "Niche Research",
     "desc": "Check ten possible low-competition YouTube niches with a manual search audit that separates a missing demonstration from missing viewer interest.",
-    "time": 7,
+    "time": 8,
     "query": "low competition youtube niches",
     "related": [
       "/blog/youtube-niche-analyzer-free/",
@@ -265,14 +297,16 @@
       "/blog/how-to-find-similar-youtube-channels/"
     ],
     "cover": "/covers/low-competition-youtube-niches.webp",
-    "alt": "Movie camera planting a flag on a mountain"
+    "alt": "Movie camera planting a flag on a mountain",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/how-to-find-similar-youtube-channels/",
     "title": "How to Find Similar YouTube Channels for Useful Research",
     "cat": "Niche Research",
     "desc": "Build a comparison list of similar YouTube channels using viewer tasks, audience reports and an evidence sheet. Learn which channels to exclude and why.",
-    "time": 7,
+    "time": 8,
     "query": "how to find similar youtube channels",
     "related": [
       "/blog/low-competition-youtube-niches/",
@@ -281,14 +315,16 @@
     ],
     "cover": "/covers/how-to-find-similar-youtube-channels.webp",
     "alt": "Binoculars showing two matching video channels",
-    "seoTitle": "How to Find Similar YouTube Channels"
+    "seoTitle": "How to Find Similar YouTube Channels",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/how-to-use-google-trends-for-youtube/",
     "title": "How to Use Google Trends for YouTube Niche Research",
     "cat": "Niche Research",
     "desc": "Compare YouTube Search interest in Google Trends, interpret the 0–100 index and use a recurring seasonal pattern to plan when to film a tutorial.",
-    "time": 7,
+    "time": 8,
     "query": "how to use google trends for youtube",
     "related": [
       "/blog/youtube-niche-analyzer-free/",
@@ -296,7 +332,9 @@
       "/blog/low-competition-youtube-niches/"
     ],
     "cover": "/covers/how-to-use-google-trends-for-youtube.webp",
-    "alt": "Trend line rising beside a calendar"
+    "alt": "Trend line rising beside a calendar",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-outlier-videos/",
@@ -312,14 +350,16 @@
     ],
     "cover": "/covers/youtube-outlier-videos.webp",
     "alt": "Rocket climbing above a bar chart",
-    "seoTitle": "How to Spot and Test YouTube Outlier Videos"
+    "seoTitle": "How to Spot and Test YouTube Outlier Videos",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-content-gap-analysis/",
     "title": "YouTube Content Gap Analysis: Find the Missing Demonstration",
     "cat": "Niche Research",
     "desc": "Turn viewer questions into a YouTube content gap analysis with timestamp notes, a worked audit and a practical way to choose between a new video and an update.",
-    "time": 7,
+    "time": 8,
     "query": "youtube content gap analysis",
     "related": [
       "/blog/low-competition-youtube-niches/",
@@ -328,14 +368,16 @@
     ],
     "cover": "/covers/youtube-content-gap-analysis.webp",
     "alt": "Video puzzle with a missing piece",
-    "seoTitle": "YouTube Content Gap Analysis With Examples"
+    "seoTitle": "YouTube Content Gap Analysis With Examples",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-niche-saturation/",
     "title": "Is Your YouTube Niche Saturated? A Ten-Video Audit",
     "cat": "Niche Research",
     "desc": "Audit ten competing videos, identify gaps and check your conclusion against a second search before investing in a crowded YouTube niche.",
-    "time": 7,
+    "time": 8,
     "query": "youtube niche saturation",
     "related": [
       "/blog/low-competition-youtube-niches/",
@@ -343,14 +385,16 @@
       "/blog/youtube-niche-analyzer-free/"
     ],
     "cover": "/covers/youtube-niche-saturation.webp",
-    "alt": "Jar packed with red play buttons"
+    "alt": "Jar packed with red play buttons",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/faceless-youtube-channel-ideas/",
     "title": "24 Faceless YouTube Channel Ideas With a Second Episode",
     "cat": "Faceless YouTube",
     "desc": "Compare 24 faceless YouTube channel ideas by filming style, then plan two episodes for each with original footage, diagrams, screen recordings or sound.",
-    "time": 7,
+    "time": 8,
     "query": "faceless youtube channel ideas",
     "related": [
       "/blog/faceless-vs-personal-brand-youtube/",
@@ -359,14 +403,16 @@
     ],
     "cover": "/covers/faceless-youtube-channel-ideas.webp",
     "alt": "Ghost in a cap holding a glowing idea bulb",
-    "seoTitle": "24 Faceless YouTube Channel Ideas and Follow-Ups"
+    "seoTitle": "24 Faceless YouTube Channel Ideas and Follow-Ups",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-videos-without-talking/",
     "title": "How to Make YouTube Videos Without Talking",
     "cat": "Faceless YouTube",
     "desc": "Plan a silent YouTube tutorial with clear movements, readable text, natural sounds and an accessible caption track. Includes a timed paper-folding example.",
-    "time": 7,
+    "time": 8,
     "query": "youtube videos without talking",
     "related": [
       "/blog/hands-only-youtube-videos/",
@@ -374,14 +420,16 @@
       "/blog/faceless-vs-personal-brand-youtube/"
     ],
     "cover": "/covers/youtube-videos-without-talking.webp",
-    "alt": "Microphone with a mute symbol beside a video"
+    "alt": "Microphone with a mute symbol beside a video",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/faceless-youtube-channel-setup/",
     "title": "Faceless YouTube Channel Setup: From Desk to Private Upload",
     "cat": "Faceless YouTube",
     "desc": "Set up a faceless YouTube channel with a clear identity, a privacy-safe recording desk, organized files and a private rehearsal before the first public video.",
-    "time": 7,
+    "time": 8,
     "query": "faceless youtube channel setup",
     "related": [
       "/blog/faceless-youtube-channel-ideas/",
@@ -390,14 +438,16 @@
     ],
     "cover": "/covers/faceless-youtube-channel-setup.webp",
     "alt": "Recording desk with laptop, microphone and headphones",
-    "seoTitle": "Faceless YouTube Channel Setup Guide"
+    "seoTitle": "Faceless YouTube Channel Setup Guide",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/hands-only-youtube-videos/",
     "title": "How to Film Hands-Only YouTube Videos With a Phone",
     "cat": "Faceless YouTube",
     "desc": "Film hands-only tutorials with a phone using an overhead setup, consistent directions and a side angle for hidden steps. Includes a two-color cord shot list.",
-    "time": 7,
+    "time": 8,
     "query": "hands only youtube videos",
     "related": [
       "/blog/youtube-videos-without-talking/",
@@ -405,14 +455,16 @@
       "/blog/faceless-vs-personal-brand-youtube/"
     ],
     "cover": "/covers/hands-only-youtube-videos.webp",
-    "alt": "Overhead camera recording hands folding paper"
+    "alt": "Overhead camera recording hands folding paper",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/screen-recording-youtube-channel-ideas/",
     "title": "Screen Recording YouTube Channel Ideas: 15 Teachable Series",
     "cat": "Faceless YouTube",
     "desc": "Choose from 15 screen recording YouTube channel ideas and build a small series with practice files, visible cursor movements and version-aware descriptions.",
-    "time": 7,
+    "time": 8,
     "query": "screen recording youtube channel ideas",
     "related": [
       "/blog/faceless-youtube-channel-setup/",
@@ -421,14 +473,16 @@
     ],
     "cover": "/covers/screen-recording-youtube-channel-ideas.webp",
     "alt": "Screen recorder with a cursor and red recording dot",
-    "seoTitle": "15 Screen Recording YouTube Channel Ideas"
+    "seoTitle": "15 Screen Recording YouTube Channel Ideas",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/faceless-youtube-script-template/",
     "title": "Faceless YouTube Script Template With a Two-Minute Example",
     "cat": "Faceless YouTube",
     "desc": "Write a faceless YouTube script with matching footage, pauses and evidence checks. Copy a two-column template and adapt a complete two-minute example.",
-    "time": 7,
+    "time": 8,
     "query": "faceless youtube script template",
     "related": [
       "/blog/youtube-videos-without-talking/",
@@ -437,14 +491,16 @@
     ],
     "cover": "/covers/faceless-youtube-script-template.webp",
     "alt": "Ghost writing a video script with a pencil",
-    "seoTitle": "Faceless YouTube Script Template and Example"
+    "seoTitle": "Faceless YouTube Script Template and Example",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/faceless-youtube-video-editing/",
     "title": "How to Edit Faceless YouTube Videos Without Repetitive B-Roll",
     "cat": "Faceless YouTube",
     "desc": "Edit faceless YouTube videos around original evidence with a sample timeline, voiceover cleanup method, diagram checklist and practical rights review.",
-    "time": 7,
+    "time": 8,
     "query": "faceless youtube video editing",
     "related": [
       "/blog/faceless-youtube-script-template/",
@@ -453,14 +509,16 @@
     ],
     "cover": "/covers/faceless-youtube-video-editing.webp",
     "alt": "Ghost cutting an editing timeline with scissors",
-    "seoTitle": "How to Edit Faceless YouTube Videos"
+    "seoTitle": "How to Edit Faceless YouTube Videos",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/faceless-youtube-thumbnails/",
     "title": "Faceless YouTube Thumbnails: Design and Test Three Concepts",
     "cat": "Faceless YouTube",
     "desc": "Design three faceless YouTube thumbnails from one real example, check them at phone size and interpret YouTube Studio’s A/B test results responsibly.",
-    "time": 7,
+    "time": 8,
     "query": "faceless youtube thumbnails",
     "related": [
       "/blog/faceless-youtube-channel-ideas/",
@@ -469,14 +527,16 @@
     ],
     "cover": "/covers/faceless-youtube-thumbnails.webp",
     "alt": "Ghost presenting a landscape thumbnail with a cursor",
-    "seoTitle": "How to Design and Test Faceless YouTube Thumbnails"
+    "seoTitle": "How to Design and Test Faceless YouTube Thumbnails",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/faceless-youtube-content-calendar/",
     "title": "A 30-Day Faceless YouTube Content Calendar for One Creator",
     "cat": "Faceless YouTube",
     "desc": "Plan 30 days of faceless YouTube production with a daily calendar, three connected tutorials, a catch-up plan and a fair end-of-month review.",
-    "time": 7,
+    "time": 8,
     "query": "faceless youtube content calendar",
     "related": [
       "/blog/faceless-youtube-channel-setup/",
@@ -485,14 +545,16 @@
     ],
     "cover": "/covers/faceless-youtube-content-calendar.webp",
     "alt": "Ghost scheduling videos on a colorful calendar",
-    "seoTitle": "30-Day Faceless YouTube Content Calendar"
+    "seoTitle": "30-Day Faceless YouTube Content Calendar",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-shorts-ideas/",
     "title": "30 YouTube Shorts Ideas With an Opening Shot and a Payoff",
     "cat": "YouTube Shorts",
     "desc": "Pick from 30 YouTube Shorts ideas across crafts, gaming, music, photography and everyday experiments. Each includes an opening shot and a visible or audible finish.",
-    "time": 7,
+    "time": 8,
     "query": "youtube shorts ideas",
     "related": [
       "/blog/youtube-shorts-hooks/",
@@ -501,14 +563,16 @@
     ],
     "cover": "/covers/youtube-shorts-ideas.webp",
     "alt": "Bright idea bulb inside a vertical phone",
-    "seoTitle": "30 YouTube Shorts Ideas With Opening Shots"
+    "seoTitle": "30 YouTube Shorts Ideas With Opening Shots",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-shorts-hooks/",
     "title": "YouTube Shorts Hooks: 18 Openings You Can Actually Film",
     "cat": "YouTube Shorts",
     "desc": "Rewrite slow YouTube Shorts openings with 18 practical hooks, matching first frames, a timing exercise and a way to tell curiosity from confusion.",
-    "time": 7,
+    "time": 8,
     "query": "youtube shorts hooks",
     "related": [
       "/blog/youtube-shorts-ideas/",
@@ -517,14 +581,16 @@
     ],
     "cover": "/covers/youtube-shorts-hooks.webp",
     "alt": "Fishing hook catching a red play button",
-    "seoTitle": "YouTube Shorts Hooks With 18 Examples"
+    "seoTitle": "YouTube Shorts Hooks With 18 Examples",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-shorts-series-ideas/",
     "title": "YouTube Shorts Series Ideas That Work in Any Order",
     "cat": "YouTube Shorts",
     "desc": "Build a YouTube Shorts series with eight repeatable concepts, a six-episode sample season and a shuffle test for viewers who discover episode five first.",
-    "time": 7,
+    "time": 8,
     "query": "youtube shorts series ideas",
     "related": [
       "/blog/youtube-shorts-ideas/",
@@ -532,14 +598,16 @@
       "/blog/youtube-shorts-hooks/"
     ],
     "cover": "/covers/youtube-shorts-series-ideas.webp",
-    "alt": "Three portrait videos with the same recurring character"
+    "alt": "Three portrait videos with the same recurring character",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-shorts-loop-tutorial/",
     "title": "How to Loop a YouTube Short Without a Visible Jump",
     "cat": "YouTube Shorts",
     "desc": "Create a seamless YouTube Shorts loop with three filming methods, a frame-by-frame edit, audio checks and a troubleshooting table for visible jumps.",
-    "time": 7,
+    "time": 8,
     "query": "youtube shorts loop tutorial",
     "related": [
       "/blog/youtube-shorts-storyboard/",
@@ -547,14 +615,16 @@
       "/blog/youtube-shorts-ideas/"
     ],
     "cover": "/covers/youtube-shorts-loop-tutorial.webp",
-    "alt": "Circular arrows looping around a smiling phone"
+    "alt": "Circular arrows looping around a smiling phone",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/how-to-turn-long-videos-into-shorts/",
     "title": "How to Turn Long YouTube Videos Into Standalone Shorts",
     "cat": "YouTube Shorts",
     "desc": "Repurpose your own long videos into Shorts using YouTube’s Edit into a Short tool or a fresh vertical edit. Check eligibility, framing, audio and context.",
-    "time": 7,
+    "time": 8,
     "query": "how to turn long videos into shorts",
     "related": [
       "/blog/youtube-shorts-ideas/",
@@ -562,14 +632,16 @@
       "/blog/youtube-shorts-hooks/"
     ],
     "cover": "/covers/how-to-turn-long-videos-into-shorts.webp",
-    "alt": "Scissors cutting a filmstrip into a vertical clip"
+    "alt": "Scissors cutting a filmstrip into a vertical clip",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-shorts-storyboard/",
     "title": "YouTube Shorts Storyboard Template: Plan Six Useful Shots",
     "cat": "YouTube Shorts",
     "desc": "Storyboard a YouTube Short in six shots with a timed example, blank planning template, continuity checks and a second version for screen recordings.",
-    "time": 7,
+    "time": 8,
     "query": "youtube shorts storyboard",
     "related": [
       "/blog/youtube-shorts-hooks/",
@@ -578,14 +650,16 @@
     ],
     "cover": "/covers/youtube-shorts-storyboard.webp",
     "alt": "Storyboard showing a sequence of three scenes",
-    "seoTitle": "YouTube Shorts Storyboard Template for Six Shots"
+    "seoTitle": "YouTube Shorts Storyboard Template for Six Shots",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-shorts-caption-tips/",
     "title": "How to Caption YouTube Shorts Without Hiding the Action",
     "cat": "YouTube Shorts",
     "desc": "Create readable captions for YouTube Shorts with timed text examples, safe placement tests and fixes for overlapping subtitles, wrong numbers and rushed cues.",
-    "time": 7,
+    "time": 8,
     "query": "youtube shorts caption tips",
     "related": [
       "/blog/youtube-videos-without-talking/",
@@ -593,14 +667,16 @@
       "/blog/youtube-shorts-ideas/"
     ],
     "cover": "/covers/youtube-shorts-caption-tips.webp",
-    "alt": "Vertical video with captions and a speech bubble"
+    "alt": "Vertical video with captions and a speech bubble",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-shorts-vs-long-form/",
     "title": "YouTube Shorts vs Long-Form Videos: Choose by Viewer Task",
     "cat": "YouTube Shorts",
     "desc": "Decide between YouTube Shorts and long-form videos with a viewer-task checklist, sample scripts and a fair comparison of performance and production time.",
-    "time": 7,
+    "time": 8,
     "query": "youtube shorts vs long form",
     "related": [
       "/blog/youtube-shorts-ideas/",
@@ -609,14 +685,16 @@
     ],
     "cover": "/covers/youtube-shorts-vs-long-form.webp",
     "alt": "Portrait phone beside a landscape video monitor",
-    "seoTitle": "YouTube Shorts vs Long-Form Videos"
+    "seoTitle": "YouTube Shorts vs Long-Form Videos",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-automation-n8n/",
     "title": "YouTube Automation With n8n: Build a Video Review Workflow",
     "cat": "YouTube Automation",
     "desc": "Build an n8n workflow that checks a video’s review fields, routes incomplete records to Hold and shows a private preview. Includes sample JSON and failure cases.",
-    "time": 7,
+    "time": 8,
     "query": "youtube automation with n8n",
     "related": [
       "/blog/youtube-automation-software/",
@@ -625,14 +703,16 @@
     ],
     "cover": "/covers/youtube-automation-n8n.webp",
     "alt": "Connected workflow with a clock, gear and video player",
-    "seoTitle": "YouTube Automation With n8n for Video Reviews"
+    "seoTitle": "YouTube Automation With n8n for Video Reviews",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-script-writing-chatgpt/",
     "title": "How to Write and Fact-Check YouTube Scripts With ChatGPT",
     "cat": "YouTube Automation",
     "desc": "Use four ChatGPT prompts to turn notes into a YouTube script, verify claims against footage, correct overstatements and prepare a clean voiceover handoff.",
-    "time": 7,
+    "time": 8,
     "query": "youtube script writing with chatgpt",
     "related": [
       "/blog/install-youtube-automation-skill-chatgpt/",
@@ -641,14 +721,16 @@
     ],
     "cover": "/covers/youtube-script-writing-chatgpt.webp",
     "alt": "Chatbot writing a script with a pencil",
-    "seoTitle": "Write and Fact-Check YouTube Scripts With ChatGPT"
+    "seoTitle": "Write and Fact-Check YouTube Scripts With ChatGPT",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-automation-mistakes/",
     "title": "12 YouTube Automation Mistakes and How to Catch Them Early",
     "cat": "YouTube Automation",
     "desc": "Audit a YouTube automation workflow for duplicate uploads, weak sourcing, missing rights, caption errors and accidental releases with twelve practical checks.",
-    "time": 7,
+    "time": 8,
     "query": "youtube automation mistakes",
     "related": [
       "/blog/youtube-automation/",
@@ -657,14 +739,16 @@
     ],
     "cover": "/covers/youtube-automation-mistakes.webp",
     "alt": "Broken blue gear beside a warning triangle",
-    "seoTitle": "12 YouTube Automation Mistakes to Avoid"
+    "seoTitle": "12 YouTube Automation Mistakes to Avoid",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/educational-youtube-channel-ideas/",
     "title": "Educational YouTube Channel Ideas: 12 Projects That Teach a Skill",
     "cat": "Creator Guides",
     "desc": "Choose an educational YouTube channel idea with twelve project-based examples. Build a three-lesson sequence, write a learner checkpoint and test the result.",
-    "time": 7,
+    "time": 8,
     "query": "educational youtube channel ideas",
     "related": [
       "/blog/youtube-content-pillars/",
@@ -673,14 +757,16 @@
     ],
     "cover": "/covers/educational-youtube-channel-ideas.webp",
     "alt": "Open book with a planet and an atom",
-    "seoTitle": "12 Educational YouTube Channel Ideas"
+    "seoTitle": "12 Educational YouTube Channel Ideas",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/first-youtube-video-ideas/",
     "title": "First YouTube Video Ideas: 15 Ways to Start With a Useful Result",
     "cat": "Creator Guides",
     "desc": "Pick a first YouTube video from 15 filmable ideas, write the opening, plan the essential shots and run a private viewer test before publishing.",
-    "time": 7,
+    "time": 8,
     "query": "first youtube video ideas",
     "related": [
       "/blog/youtube-niches-for-beginners/",
@@ -689,14 +775,16 @@
     ],
     "cover": "/covers/first-youtube-video-ideas.webp",
     "alt": "Rocket launching from a clapperboard",
-    "seoTitle": "15 First YouTube Video Ideas for New Creators"
+    "seoTitle": "15 First YouTube Video Ideas for New Creators",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-content-pillars/",
     "title": "YouTube Content Pillars: Build a 12-Video Plan for One Audience",
     "cat": "Creator Guides",
     "desc": "Turn three recurring viewer questions into a 12-video YouTube plan, classify ambiguous ideas and compare results without letting one unusual hit dominate.",
-    "time": 7,
+    "time": 8,
     "query": "youtube content pillars",
     "related": [
       "/blog/multiple-niches-on-one-youtube-channel/",
@@ -705,14 +793,16 @@
     ],
     "cover": "/covers/youtube-content-pillars.webp",
     "alt": "Three pillars supporting a video screen",
-    "seoTitle": "YouTube Content Pillars for a 12-Video Plan"
+    "seoTitle": "YouTube Content Pillars for a 12-Video Plan",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/how-to-plan-a-youtube-series/",
     "title": "How to Plan a YouTube Series People Can Join Halfway Through",
     "cat": "Creator Guides",
     "desc": "Plan a five-episode YouTube series with entry points, practice files, chapter timestamps and a release map. Follow a paper boat from storyboard to final film.",
-    "time": 7,
+    "time": 8,
     "query": "how to plan a youtube series",
     "related": [
       "/blog/youtube-shorts-series-ideas/",
@@ -721,14 +811,16 @@
     ],
     "cover": "/covers/how-to-plan-a-youtube-series.webp",
     "alt": "Dotted route connecting numbered episode flags",
-    "seoTitle": "How to Plan a YouTube Series"
+    "seoTitle": "How to Plan a YouTube Series",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-video-ideas-from-comments/",
     "title": "How to Turn YouTube Comments Into Useful Video Ideas",
     "cat": "Creator Guides",
     "desc": "Build a private YouTube comment worksheet, separate symptoms from assumptions and turn recurring questions into a follow-up video you can verify.",
-    "time": 7,
+    "time": 8,
     "query": "youtube video ideas from comments",
     "related": [
       "/blog/youtube-content-gap-analysis/",
@@ -736,14 +828,16 @@
       "/blog/educational-youtube-channel-ideas/"
     ],
     "cover": "/covers/youtube-video-ideas-from-comments.webp",
-    "alt": "Light bulb rising from comment bubbles"
+    "alt": "Light bulb rising from comment bubbles",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/batch-filming-youtube-videos/",
     "title": "How to Batch Film Three YouTube Videos in One Session",
     "cat": "Creator Guides",
     "desc": "Batch film three tutorials with a setup-based shot list, a sample three-hour schedule, continuity notes and a recovery plan for missing footage.",
-    "time": 7,
+    "time": 8,
     "query": "batch filming youtube videos",
     "related": [
       "/blog/faceless-youtube-content-calendar/",
@@ -751,14 +845,16 @@
       "/blog/educational-youtube-channel-ideas/"
     ],
     "cover": "/covers/batch-filming-youtube-videos.webp",
-    "alt": "Stack of clapperboards beside a clock"
+    "alt": "Stack of clapperboards beside a clock",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-video-brief-template/",
     "title": "YouTube Video Brief Template: A One-Page Handoff for Editors",
     "cat": "Creator Guides",
     "desc": "Copy a one-page YouTube video brief for an editor. See a filled example, asset list, timestamped revision notes and approval checks for the final export.",
-    "time": 7,
+    "time": 8,
     "query": "youtube video brief template",
     "related": [
       "/blog/youtube-automation-business/",
@@ -767,14 +863,16 @@
     ],
     "cover": "/covers/youtube-video-brief-template.webp",
     "alt": "Video production checklist beside a camera",
-    "seoTitle": "One-Page YouTube Video Brief Template for Editors"
+    "seoTitle": "One-Page YouTube Video Brief Template for Editors",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   },
   {
     "url": "/blog/youtube-playlist-strategy/",
     "title": "YouTube Playlist Strategy: Organize a Channel Around Viewer Goals",
     "cat": "Creator Guides",
     "desc": "Build a clear YouTube playlist strategy with beginner and troubleshooting paths, official series rules, end-screen choices and a signed-out navigation audit.",
-    "time": 7,
+    "time": 8,
     "query": "youtube playlist strategy",
     "related": [
       "/blog/multiple-niches-on-one-youtube-channel/",
@@ -783,6 +881,8 @@
     ],
     "cover": "/covers/youtube-playlist-strategy.webp",
     "alt": "Layered playlist with colorful play icons and a music note",
-    "seoTitle": "YouTube Playlist Strategy for Viewer Goals"
+    "seoTitle": "YouTube Playlist Strategy for Viewer Goals",
+    "published": "2026-12-26",
+    "updated": "2026-12-28"
   }
 ]

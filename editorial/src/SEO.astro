@@ -19,7 +19,7 @@ const graph:any[]=[{
  '@type':post?'BlogPosting':(pageTypes[path] || (['/privacy-policy/','/terms/','/disclaimer/','/editorial-policy/'].includes(path)?'WebPage':'CollectionPage')),
  name:path==='/'?'YTNiches':title,url,description:desc,image,inLanguage:'en',publisher:brand,
  ...(path==='/authors/'?{mainEntity:author}:{}),
- ...(post?{author,headline:title,articleSection:post.cat,mainEntityOfPage:url}:{})
+ ...(post?{author,datePublished:post.published,dateModified:post.updated,headline:title,articleSection:post.cat,mainEntityOfPage:url}:{})
 }]
 if(crumbs.length>1)graph.push({'@type':'BreadcrumbList',itemListElement:crumbs.map(([name,route],i)=>({
  '@type':'ListItem',position:i+1,name,item:abs(route)

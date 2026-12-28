@@ -34,6 +34,12 @@ Replace “Fold this” with “Leave a finger-width gap.” Record the crease s
 
 Mute the video for the first pass. On the second, read every label aloud at a comfortable pace. Extend the shot if your hands cover the instruction before you finish reading.
 
+### Replace a spoken instruction
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-videos-without-talking.svg" alt="Point to notch → Align the tabs → Show the click"><ol><li>Point to notch</li><li>Align the tabs</li><li>Show the click</li></ol></div>
+
+Draw the join in your [storyboard](/blog/youtube-shorts-storyboard/). Add a [short caption](/blog/youtube-shorts-caption-tips/) only if the viewer needs information the picture cannot show, such as the wait time for glue.
+
 ## A complete silent sequence for a paper pocket
 
 Use a rectangular sheet with one colored side. Fold the lower portion upward to form a pocket and fold the sides around the back. Secure the sides with removable tape for the demonstration. The lesson is about leaving enough space for a card. Show the tape so viewers understand why the sides hold.

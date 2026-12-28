@@ -27,6 +27,12 @@ For a knot tutorial, record the full sequence from above. Then film the moment t
 
 Pause immediately after the crossing. Can someone identify the loose end? If both strands appear identical, reshoot with a striped cord. A mirrored image can reverse left and right instructions, so check the exported file.
 
+### When fingers hide the work
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/hands-only-youtube-videos.svg" alt="Pinch the cord → Rotate the grip → Show the loop"><ol><li>Pinch the cord</li><li>Rotate the grip</li><li>Show the loop</li></ol></div>
+
+Try the movement [without narration](/blog/youtube-videos-without-talking/). If the crossing still disappears, insert a reverse angle during the [faceless edit](/blog/faceless-youtube-video-editing/) while preserving the direction of the cord.
+
 ## Build a reference frame
 
 Lay a sheet of neutral paper on the table. Put a small mark near the upper edge and use it as north in your notes. Mark the position of the object outside the final crop. Photograph the setup from farther back so you can restore it after a break.

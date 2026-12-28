@@ -25,6 +25,12 @@ Close notifications, enlarge interface text and record a rehearsal at the final 
 
 Include the app version and operating system in the description. Explain what the setting changes so the lesson remains usable if a menu moves. Supply a clean practice file when you own the rights.
 
+### Keep the cursor easy to follow
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/screen-recording-youtube-channel-ideas.svg" alt="Select a row → Apply a filter → Count results"><ol><li>Select a row</li><li>Apply a filter</li><li>Count results</li></ol></div>
+
+In the [video brief](/blog/youtube-video-brief-template/), name the row that must remain visible. During the [editing pass](/blog/faceless-youtube-video-editing/), hold the final count long enough for someone to check it against their own sheet.
+
 ## Fifteen ideas and their practice files
 
 |Series|File to prepare|First result|

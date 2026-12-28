@@ -35,6 +35,12 @@ For the third concept, focus on the decision. Show the brightness control beside
 
 Keep the episode consistent with the image. If you never adjusted brightness in the recording, the third version promises a different lesson. Replace it with a choice you actually demonstrate.
 
+### One subject at phone size
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/faceless-youtube-thumbnails.svg" alt="Crop the pencil → Keep the line → Shrink the image"><ol><li>Crop the pencil</li><li>Keep the line</li><li>Shrink the image</li></ol></div>
+
+Before the [recording setup](/blog/faceless-youtube-channel-setup/) comes down, take a still of the finished line. Add a [thumbnail note to the brief](/blog/youtube-video-brief-template/) stating which mark must remain legible.
+
 ## Capture assets during filming
 
 Save the original, the imperfect result and the corrected result before flattening the project. Use the same visible corner or distinctive line as a reference point. A small pencil star in the margin can make it obvious that both pictures show the same sheet.

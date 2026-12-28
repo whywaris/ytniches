@@ -55,6 +55,12 @@ Paste a representative upload into [TubeCrew’s YouTube Data Viewer](https://tu
 
 Use four columns named Need, Gap, Access and Range. Enter a whole number from zero through two for each. Leave an unknown cell blank. The distinction between “I haven't checked” and “I checked and found nothing” protects a promising idea from a premature rejection.
 
+### When a high score misleads
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-niche-analyzer-free.svg" alt="Strong demand → No permission → Pause the shoot"><ol><li>Strong demand</li><li>No permission</li><li>Pause the shoot</li></ol></div>
+
+A museum tour could earn points for demand, a missing explanation and many follow-ups. If the gallery prohibits filming, choose a different setting before booking the shoot.
+
 ## A reusable niche analysis worksheet
 
 Here is a scoring rule for a solo creator with one free afternoon per week. Change the weights if your constraints differ.
@@ -75,6 +81,8 @@ Put the niche name in column A. Put the four scores in B through E. In F2 enter 
 |Museum display photography|1|2|0|2|5|
 
 These are invented observations for the exercise. The pottery creator owns several bowls and controls a kitchen table. The museum idea depends on access nobody has confirmed. A creator who works at a museum and has filming permission would score it differently.
+
+[Try the interactive scoring table](#score) or [download a blank comparison worksheet](/resources/shortlist.csv).
 
 ## Try to overturn the winner
 

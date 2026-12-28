@@ -24,6 +24,12 @@ This comparison uses product documentation and a sample workflow. It covers capa
 
 A recording preset and a scheduled release both save repeated work. Only one of them can put a video in front of the public. Treat those risks differently when testing a new setup.
 
+### Find the missing handoff
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-automation-software.svg" alt="Export ready → Editor notified → Receipt logged"><ol><li>Export ready</li><li>Editor notified</li><li>Receipt logged</li></ol></div>
+
+Time one release from export to acknowledgment. A faster renderer saves little if nobody knows the file is waiting in a shared folder.
+
 ## YouTube Studio for a reliable release
 
 Use Studio when your main problem is being away from the computer at publication time. Follow [YouTube’s scheduling steps](https://support.google.com/youtube/answer/1270709?hl=en). Select the correct file, complete the details and review the Schedule controls for the date, time and time zone. Check the resulting status in Content.

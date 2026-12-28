@@ -25,6 +25,12 @@ Photograph the boat at evenly spaced marks with a fixed camera. Assemble the ima
 
 Record a paper rustle for the sail and add a title. Play the complete scene before reviewing the sequence. Put links to prerequisites in each description and arrange the playlist in production order.
 
+### A series without prerequisites
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/how-to-plan-a-youtube-series.svg" alt="Show the object → Recap one step → Offer a next task"><ol><li>Show the object</li><li>Recap one step</li><li>Offer a next task</li></ol></div>
+
+Use the [content pillar map](/blog/youtube-content-pillars/) to choose a skill that comes up in several lessons. Put its full explanation in a [starter playlist](/blog/youtube-playlist-strategy/) and give returning viewers a one-sentence reminder.
+
 ## Make an entry point for each episode
 
 |Episode|What a returning viewer has|What a newcomer needs|Finish line|

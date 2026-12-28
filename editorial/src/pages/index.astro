@@ -13,7 +13,8 @@ import {ArrowRight,Sparkles} from 'lucide-astro'
 <div class="bar"><h2><Sparkles color="#285bff"/> Featured guides</h2><a class="more" href="/blog/">View all guides <ArrowRight size={18}/></a></div>
 <Cards items={[posts[0],posts[2],posts[8]]}/>
 <h2>Browse by topic</h2><div class="chips">{topics.map(t=><a href={'/'+slug(t)+'/'}>{t}</a>)}</div>
-<h2>Research your niche</h2><Cards items={[posts[1],posts[3],posts[4]]}/><section class="ideas">
+<h2>Research your niche</h2>
+<p class="summary">Already have a shortlist? <a class="inlineLink" href="/blog/youtube-niche-analyzer-free/#score">Compare three ideas</a> by audience need, missing information, filming access and follow-up potential.</p><Cards items={[posts[1],posts[3],posts[4]]}/><section class="ideas">
 <h2>What could you film this weekend?</h2>
 <p class="summary">Start with a format you can make at home. Each idea below gives the same viewer a reason to come back for a second video.</p>
 {[

@@ -29,6 +29,12 @@ Look for a third channel in the other channels your audience watches report if a
 
 Record one choice you admire and one you would change. “Show the thread path with contrasting ink” gives you a production decision. “Be more like this channel” gives you none.
 
+### Choose a fair comparison
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/how-to-find-similar-youtube-channels.svg" alt="Same task → Similar age → Check the format"><ol><li>Same task</li><li>Similar age</li><li>Check the format</li></ol></div>
+
+Pair two recent beginner repairs before you [look for outliers](/blog/youtube-outlier-videos/). If one is a 20-second reveal, [compare the formats](/blog/youtube-shorts-vs-long-form/) before treating the larger count as evidence for a different niche.
+
 ## Find candidates through four routes
 
 **Search for a task.** Start with the smallest useful action, such as “start a pamphlet stitch.” Open tutorials that show the thread passing through the first hole. Check the channel's recent library to see whether the creator regularly teaches similar work or made one isolated example.

@@ -14,6 +14,10 @@ Pick a question you can answer on camera this week. For example, if you teach ph
 
 AI helped draft and revise this collection and create the homepage illustration. The sample channels, scripts and production budgets are teaching examples. They do not represent personal channel results or product tests by a named creator.
 
+## How to check the examples
+
+You can repeat the [caption width test](/blog/youtube-shorts-caption-tips/#a-caption-that-overruns-the-frame) with your own font or run the [reviewer validation test](/blog/youtube-automation-n8n/#why-the-reviewer-check-tests-the-type-first) locally. Both guides explain the limits of the tests. For corrections, send the [guide and section name](/contact/).
+
 ## Selected work
 
 - [Compare faceless and personal brand channels](/blog/faceless-vs-personal-brand-youtube/)

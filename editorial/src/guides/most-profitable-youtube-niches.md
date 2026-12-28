@@ -30,6 +30,12 @@ First, an ad impression and a video view count different events. Some views show
 
 Season and viewer geography can shift advertiser demand. Two channels publishing similar software tutorials can therefore see different results. A screenshot from a holiday campaign is especially weak evidence for planning an ordinary month.
 
+### What an extra shoot costs
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/most-profitable-youtube-niches.svg" alt="Two shoots → One reshoot → Compare hours"><ol><li>Two shoots</li><li>One reshoot</li><li>Compare hours</li></ol></div>
+
+If a reshoot adds three hours to a four-hour lesson, a small lead in cash receipts can disappear on an hourly comparison. Write down the time spent resetting the scene as well as time spent recording.
+
 ## Eight YouTube niches worth comparing
 
 These editorial picks meet three conditions. A solo creator can demonstrate the subject, viewers have reasons to return, and there is a plausible way to support the work beyond ads. The order reflects production differences. It does not represent observed earnings.

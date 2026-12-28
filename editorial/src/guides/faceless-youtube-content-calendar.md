@@ -25,6 +25,12 @@ Correct the confusing step and publish by day 10. Spend days 11–14 recording m
 
 Use days 22–24 to collect questions. Film one follow-up on days 25–27 and allow two days for corrections. On day 30 compare equal periods where possible. Keep the format you can repeat and schedule a later review for the newest upload.
 
+### One afternoon, three releases
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/faceless-youtube-content-calendar.svg" alt="Set up once → Record three jobs → Space the edits"><ol><li>Set up once</li><li>Record three jobs</li><li>Space the edits</li></ol></div>
+
+Group recordings by camera position with a [batch schedule](/blog/batch-filming-youtube-videos/). Then [order the series](/blog/how-to-plan-a-youtube-series/) by difficulty so the simplest job goes live first even if you shot it last.
+
 ## Choose a thread for all three uploads
 
 Imagine a channel for people digitizing family recipe cards. The first video shows how to photograph a curled card. The second compares two brightness settings for faded pencil. The third answers a question about organizing the finished pictures without exposing private details.

@@ -1,0 +1,4 @@
+Idea,Need (0-2),Gap (0-2),Access (0-2),Range (0-2),Score out of 10,Necessary permissions confirmed?,Evidence
+,,,,,"=IF(COUNT(B2:E2)<4,""Check"",B2+C2+2*D2+E2)",,
+,,,,,"=IF(COUNT(B3:E3)<4,""Check"",B3+C3+2*D3+E3)",,
+,,,,,"=IF(COUNT(B4:E4)<4,""Check"",B4+C4+2*D4+E4)",,

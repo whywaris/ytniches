@@ -23,6 +23,12 @@ Now try adding a decorative restriction. “Photography on Tuesdays” changes l
 |Outcome|What should be different afterward?|Dinner ready with a manageable cleanup|
 |Method|How will each episode show it?|Overhead footage and a final counter check|
 
+### Narrow by one constraint
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/how-to-narrow-down-a-youtube-niche.svg" alt="Home cooking → One small pan → Crisp vegetables"><ol><li>Home cooking</li><li>One small pan</li><li>Crisp vegetables</li></ol></div>
+
+Use a [niche finder exercise](/blog/youtube-niche-finder/) to list what a small kitchen rules out. Then [check for a missing demonstration](/blog/youtube-content-gap-analysis/) of how much food fits before the vegetables begin to steam.
+
 ## From a category to one useful series
 
 A broad cooking channel competes for attention with every recipe someone could make. A narrower series helps someone decide what they can make tonight with the equipment they actually have.

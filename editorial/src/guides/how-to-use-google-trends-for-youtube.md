@@ -39,6 +39,12 @@ Keep a short record every time you change a filter.
 
 A particularly tricky example is “shorts.” A clothing maker and a video editor both use that word. Inspect related queries and add context before interpreting the curve. A chart can be mathematically correct while measuring a different audience.
 
+### Seasonal upload timing
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/how-to-use-google-trends-for-youtube.svg" alt="Mark the peak → Find the rise → Count back"><ol><li>Mark the peak</li><li>Find the rise</li><li>Count back</li></ol></div>
+
+Use your [content calendar](/blog/faceless-youtube-content-calendar/) to reserve a recording slot before the earliest recurring rise. [Batch the evergreen shots](/blog/batch-filming-youtube-videos/) separately so a late seasonal change only costs one pickup.
+
 ## Understand what a 100 actually means
 
 [Google's data FAQ](https://support.google.com/trends/answer/4365533?hl=en) explains that Trends uses a sample and scales relative search interest. The proportion of searches for a term within the relevant context matters. A region with a high index can have fewer actual searches than a much larger region.

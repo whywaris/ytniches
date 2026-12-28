@@ -23,6 +23,12 @@ Create a new workflow in an n8n environment you control. Keep it in manual testi
 
 This separation matters. A passed check means the supplied record meets a few simple rules. It says nothing about the actual quality of the footage or the validity of a music license.
 
+### A workflow that stops safely
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-automation-n8n.svg" alt="Read record → Missing reviewer → Hold export"><ol><li>Read record</li><li>Missing reviewer</li><li>Hold export</li></ol></div>
+
+Add a blank reviewer to your [automation test cases](/blog/youtube-automation-mistakes/). If a [brief-writing agent](/blog/youtube-automation-agent/) supplies a plausible name, discard that field and check the original approval record.
+
 ## Step 1. Set up the manual trigger
 
 Add a [Manual Trigger](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.manualworkflowtrigger/) to the canvas. Name it Run a test. A manual trigger is useful because you decide when the workflow runs and can inspect each execution before trying another input.
@@ -48,9 +54,9 @@ Connect an [If node](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nod
 
 |Expression|Condition|Expected value|
 |---|---|---|
-|`{{ String($json.episode ?? "").trim() }}`|Is not empty|—|
-|`{{ String($json.version ?? "").trim() }}`|Is not empty|—|
-|`{{ String($json.reviewer ?? "").trim() }}`|Is not empty|—|
+|`{{ typeof $json.episode === "string" ? $json.episode.trim() : "" }}`|Is not empty|—|
+|`{{ typeof $json.version === "string" ? $json.version.trim() : "" }}`|Is not empty|—|
+|`{{ typeof $json.reviewer === "string" ? $json.reviewer.trim() : "" }}`|Is not empty|—|
 |`{{ $json.rights ?? "" }}`|Equals|checked|
 |`{{ $json.captions ?? "" }}`|Equals|checked|
 |`{{ $json.master ?? "" }}`|Equals|`{{ $json.episode + "-" + $json.version + ".mp4" }}`|
@@ -58,6 +64,19 @@ Connect an [If node](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nod
 For the final comparison, set both sides to expression mode. If you type the braces into a fixed text field, the comparison may literally look for a filename containing braces. Inspect the preview. With the sample data, both sides should show Paper-014-v3.mp4.
 
 Keep the values case-sensitive for the exercise. If you later permit multiple spellings, document the mapping and reject unknown ones. A free-form value such as “almost checked” should never pass a test intended for “checked.”
+
+### Why the reviewer check tests the type first
+
+We ran eight records through a JavaScript reproduction of the comparisons above. An earlier rule used `String(value ?? "").trim()`. That rejected whitespace but accepted a Boolean, a number and an object as reviewer names. Each became nonempty text.
+
+|Input change|Earlier check|Text-only check|
+|---|---|---|
+|Unchanged sample|Review|Review|
+|Whitespace reviewer|Hold|Hold|
+|Reviewer set to false, 123 or an empty object (three runs)|Review|Hold|
+|Unconfirmed rights, missing captions or stale version (three runs)|Hold|Hold|
+
+The revised rule rejected all seven invalid samples. It still cannot tell whether “Sam” is authorized. Verify the reviewer against your roster before release. [Inspect the local test script](/resources/review-test.mjs) and run it with Node.js to reproduce the comparison. This test exercises the expressions outside n8n. Check your node configuration separately.
 
 ## Step 3. Make the two outcomes observable
 

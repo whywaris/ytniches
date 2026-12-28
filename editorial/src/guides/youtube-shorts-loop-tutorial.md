@@ -25,6 +25,12 @@ Cut the first pass midway through the covered section. End the final pass at a m
 
 A sudden change in room sound can expose an otherwise clean transition. Blend the ambient tracks briefly under the cover. Keep a clear view of the finished drawing before the loop restarts.
 
+### A clean notebook loop
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/youtube-shorts-loop-tutorial.svg" alt="Mark the corner → Match motion → Replay twice"><ol><li>Mark the corner</li><li>Match motion</li><li>Replay twice</li></ol></div>
+
+Draw the notebook corner on the first and last [storyboard frames](/blog/youtube-shorts-storyboard/). Check the [final caption](/blog/youtube-shorts-caption-tips/) as well, since a disappearing word can expose an otherwise clean edit.
+
 ## Three ways to hide the join
 
 |Method|What must match|Good first subject|

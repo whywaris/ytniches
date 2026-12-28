@@ -22,6 +22,12 @@ Add two private columns. In one, record the time the episode took. In the other,
 |The old subject is no longer available|Use an archive to explain past decisions|Outdated route information|
 |You want to teach an unrelated skill|Record a separate private pilot|A weak connection invented for convenience|
 
+### A bridge between audiences
+
+<div class="process"><img class="steps" loading="lazy" width="720" height="168" src="/diagrams/how-to-change-your-youtube-niche.svg" alt="Train itinerary → Station walk → Walking route"><ol><li>Train itinerary</li><li>Station walk</li><li>Walking route</li></ol></div>
+
+Before changing the channel name, [plan a short series](/blog/how-to-plan-a-youtube-series/) around walks that begin at a station. Use [viewer comments](/blog/youtube-video-ideas-from-comments/) to distinguish requests for route maps from questions about fares.
+
 ## Make the transition visible
 
 A gradual topic change works when viewers can recognize a familiar benefit in the first new episode. A travel photographer moving into editing already has a useful connection in the photos from previous trips.
